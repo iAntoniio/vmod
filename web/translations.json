@@ -1,0 +1,2510 @@
+{
+  "Lernphase": {
+    "en": "Learning Phase",
+    "es": "Fase de Aprendizaje"
+  },
+  "Automatik aktiv": {
+    "en": "Auto Enabled",
+    "es": "Automático Activado"
+  },
+  "Pausiert": {
+    "en": "Paused",
+    "es": "Pausado"
+  },
+  "Nur prüfen": {
+    "en": "Only Review",
+    "es": "Solo Revisar"
+  },
+  "Nachricht löschen": {
+    "en": "Delete Message",
+    "es": "Borrar Mensaje"
+  },
+  "Verwarnung per DM": {
+    "en": "DM Warning",
+    "es": "Aviso DM"
+  },
+  "Timeout": {
+    "en": "Timeout",
+    "es": "Aislamiento temporal"
+  },
+  "Unauffällig": {
+    "en": "Clear",
+    "es": "Claro"
+  },
+  "Prüfen": {
+    "en": "Review",
+    "es": "Revisar"
+  },
+  "Verstoß vermutet": {
+    "en": "Violation Suspected",
+    "es": "Violación Sospechada"
+  },
+  "Prüffehler": {
+    "en": "Review Failed",
+    "es": "Revisión Fallida"
+  },
+  "Übersicht": {
+    "en": "Overview",
+    "es": "Resumen"
+  },
+  "Mod-Fälle": {
+    "en": "Moderation cases",
+    "es": "Casos de moderación"
+  },
+  "Moderations-Audit": {
+    "en": "Moderation Audit",
+    "es": "Auditoría de Moderación"
+  },
+  "Alts": {
+    "en": "Linked accounts",
+    "es": "Cuentas vinculadas"
+  },
+  "Commands": {
+    "en": "Commands",
+    "es": "Comandos"
+  },
+  "AutoMod": {
+    "en": "AutoMod",
+    "es": "AutoMod"
+  },
+  "Regelwerk": {
+    "en": "Rules",
+    "es": "Reglas"
+  },
+  "Ausnahmen": {
+    "en": "Exceptions",
+    "es": "Excepciones"
+  },
+  "KI-Chat": {
+    "en": "AI Chat",
+    "es": "Chat de IA"
+  },
+  "KI & Testbereich": {
+    "en": "AI & Test Area",
+    "es": "Área de IA y Pruebas"
+  },
+  "Verbindungen": {
+    "en": "Connections",
+    "es": "Conexiones"
+  },
+  "Einstellungen": {
+    "en": "Settings",
+    "es": "Configuración"
+  },
+  "Systemprotokoll": {
+    "en": "System Log",
+    "es": "Registro del Sistema"
+  },
+  "Schließen": {
+    "en": "Close",
+    "es": "Cerrar"
+  },
+  "Einstellungen gespeichert.": {
+    "en": "Settings saved.",
+    "es": "Configuración guardada."
+  },
+  "Moderation gestoppt.": {
+    "en": "Moderation stopped.",
+    "es": "Moderación detenida."
+  },
+  "Der lokale Server ist nicht erreichbar. Starte Start-VMod.cmd.": {
+    "en": "The local server is not reachable. Start Start-VMod.cmd.",
+    "es": "El servidor local no es accesible. Inicia Start-VMod.cmd."
+  },
+  "Dein Kontrollzentrum wird geladen …": {
+    "en": "Your control center is loading …",
+    "es": "Tu centro de control se está cargando …"
+  },
+  "Erneut verbinden": {
+    "en": "Reconnect",
+    "es": "Reconectar"
+  },
+  "V-Mod Übersicht": {
+    "en": "V-Mod Overview",
+    "es": "Vista general de V-Mod"
+  },
+  "Dein Discord-Server": {
+    "en": "Your Discord Server",
+    "es": "Tu Servidor de Discord"
+  },
+  "Discord verbunden": {
+    "en": "Discord Connected",
+    "es": "Discord Conectado"
+  },
+  "Discord offline": {
+    "en": "Discord Offline",
+    "es": "Discord Fuera de Línea"
+  },
+  "Einrichtung ausstehend": {
+    "en": "Setup Pending",
+    "es": "Configuración Pendiente"
+  },
+  "Dashboard": {
+    "en": "Dashboard",
+    "es": "Panel de Control"
+  },
+  "Arbeitsbereich": {
+    "en": "Workspace",
+    "es": "Área de Trabajo"
+  },
+  "Regeln & KI": {
+    "en": "Rules & AI",
+    "es": "Reglas y IA"
+  },
+  "Verwaltung": {
+    "en": "Administration",
+    "es": "Administración"
+  },
+  "Lokales Dashboard": {
+    "en": "Local Dashboard",
+    "es": "Panel Local"
+  },
+  "Menü öffnen": {
+    "en": "Open Menu",
+    "es": "Abrir Menú"
+  },
+  "Kontrollzentrum": {
+    "en": "Control Center",
+    "es": "Centro de Control"
+  },
+  "Fälle durchsuchen": {
+    "en": "Search cases",
+    "es": "Buscar casos"
+  },
+  "Not-Aus: Prüfungen und neue Maßnahmen stoppen": {
+    "en": "Emergency: Stop Reviews and New Actions",
+    "es": "Emergencia: Detener Revisiones y Acciones Nuevas"
+  },
+  "Not-Aus": {
+    "en": "Emergency stop",
+    "es": "Parada de emergencia"
+  },
+  "Verbindung zum lokalen Server verloren. Die angezeigten Daten sind möglicherweise veraltet.": {
+    "en": "Lost Connection to Local Server. Data may be outdated.",
+    "es": "Se Perdió la Conexión al Servidor Local. Los Datos Pueden Estar Desactualizados."
+  },
+  "Discord noch nicht verbunden": {
+    "en": "Discord Not Connected",
+    "es": "Discord No Conectado"
+  },
+  "v0.1.0 · Lokal": {
+    "en": "v0.1.0 · Local",
+    "es": "v0.1.0 · Local"
+  },
+  "Meldung schließen": {
+    "en": "Close Report",
+    "es": "Cerrar Informe"
+  },
+  "Abbrechen": {
+    "en": "Cancel",
+    "es": "Cancelar"
+  },
+  "Bestätigen": {
+    "en": "Confirm",
+    "es": "Confirmar"
+  },
+  "Discord verbinden": {
+    "en": "Connect to Discord",
+    "es": "Conectar a Discord"
+  },
+  "Server & Protokoll wählen": {
+    "en": "Select Server & Log",
+    "es": "Seleccionar Servidor y Registro"
+  },
+  "KI-Verbindung testen": {
+    "en": "Test AI Connection",
+    "es": "Probar Conexión con IA"
+  },
+  "Geprüfte Nachrichten": {
+    "en": "Reviewed Messages",
+    "es": "Mensajes Revisados"
+  },
+  "Heute · Europe/Berlin": {
+    "en": "Today · Europe/Berlin",
+    "es": "Hoy · Europe/Berlín"
+  },
+  "Offene Mod-Fälle": {
+    "en": "Open Moderation Cases",
+    "es": "Casos de Moderación Abiertos"
+  },
+  "Warten auf dein Feedback": {
+    "en": "Waiting for Your Feedback",
+    "es": "Esperando tu Comentarios"
+  },
+  "Ausgeführte Maßnahmen": {
+    "en": "Actions Executed",
+    "es": "Acciones Ejecutadas"
+  },
+  "In der Lernphase deaktiviert": {
+    "en": "Disabled in learning mode",
+    "es": "Desactivado en el modo de aprendizaje"
+  },
+  "Heute automatisch ausgeführt": {
+    "en": "Automatically Run Today",
+    "es": "Ejecutar Automáticamente Hoy"
+  },
+  "KI-Anfragen heute": {
+    "en": "AI Requests Today",
+    "es": "Solicitudes de IA Hoy"
+  },
+  "Moderation": {
+    "en": "Moderation",
+    "es": "Moderación"
+  },
+  "Serverübersicht": {
+    "en": "Server Overview",
+    "es": "Resumen del Servidor"
+  },
+  "Fallprüfung": {
+    "en": "Case Review",
+    "es": "Revisión de Casos"
+  },
+  "Posteingang leer": {
+    "en": "Inbox Empty",
+    "es": "Bandeja de Entrada Vacía"
+  },
+  "Ein Fall ist offen": {
+    "en": "One open case",
+    "es": "Un caso pendiente"
+  },
+  "Öffne die Fallliste, prüfe den Kontext und gib dem Team deine Einschätzung.": {
+    "en": "Open the case list, review the context and give your assessment to the team.",
+    "es": "Abra la lista de casos, revise el contexto y proporcione su evaluación al equipo."
+  },
+  "Neue Fälle erscheinen hier, sobald eine Nachricht zur Prüfung vorliegt.": {
+    "en": "New cases appear here as soon as a message is available for review.",
+    "es": "Los nuevos casos aparecen aquí tan pronto como haya un mensaje disponible para su revisión."
+  },
+  "Mod-Fälle öffnen": {
+    "en": "Open moderation cases",
+    "es": "Abrir casos de moderación"
+  },
+  "Werkzeuge": {
+    "en": "Tools",
+    "es": "Herramientas"
+  },
+  "Maßnahmen nachschlagen": {
+    "en": "Lookup Actions",
+    "es": "Buscar Medidas"
+  },
+  "Verknüpfte Accounts": {
+    "en": "Linked Accounts",
+    "es": "Cuentas Vinculadas"
+  },
+  "Mitglieder suchen und verbinden": {
+    "en": "Search and Connect Members",
+    "es": "Buscar y Conectar Miembros"
+  },
+  "Befehle und Beispiele ansehen": {
+    "en": "View Commands and Examples",
+    "es": "Ver Comandos y Ejemplos"
+  },
+  "Fast startklar": {
+    "en": "Almost Ready to Start",
+    "es": "Casi Listo para Empezar"
+  },
+  "Drei Schritte bis zum ersten Scan": {
+    "en": "Three Steps to the First Scan",
+    "es": "Tres Pasos para el Primer Escaneo"
+  },
+  "Moderationsaktivität": {
+    "en": "Moderation Activity",
+    "es": "Actividad de Modulación"
+  },
+  "Erfolgreiche KI-Prüfungen der letzten 24 Stunden": {
+    "en": "Successful AI Reviews of the Last 24 Hours",
+    "es": "Revisiones de IA Exitosas de las Últimas 24 Horas"
+  },
+  "Geprüft": {
+    "en": "Reviewed",
+    "es": "Revisado"
+  },
+  "Anfragen heute": {
+    "en": "Requests Today",
+    "es": "Solicitudes Hoy"
+  },
+  "Noch keine Messwerte": {
+    "en": "No Metrics Yet",
+    "es": "Aún Sin Métricas"
+  },
+  "Systemstatus": {
+    "en": "System Status",
+    "es": "Estado del Sistema"
+  },
+  "Discord-Bot": {
+    "en": "Discord Bot",
+    "es": "Bot de Discord"
+  },
+  "Verbunden": {
+    "en": "Connected",
+    "es": "Conectado"
+  },
+  "Noch nicht verbunden": {
+    "en": "Not Connected",
+    "es": "No Conectado"
+  },
+  "Lokale KI · Ollama": {
+    "en": "Local AI · Ollama",
+    "es": "IA Local · Ollama"
+  },
+  "Verbindung geprüft": {
+    "en": "Connection Verified",
+    "es": "Conexión Verificada"
+  },
+  "Verbindung testen": {
+    "en": "Test Connection",
+    "es": "Probar Conexión"
+  },
+  "Protokoll-Channel": {
+    "en": "Log Channel",
+    "es": "Canal de Registro"
+  },
+  "Channel hinterlegt": {
+    "en": "Channel Linked",
+    "es": "Canal Enlazado"
+  },
+  "Channel auswählen": {
+    "en": "Select Channel",
+    "es": "Seleccionar Canal"
+  },
+  "Warteschlange": {
+    "en": "Queue",
+    "es": "Cola"
+  },
+  "· Prüfung läuft": {
+    "en": "Review in Progress",
+    "es": "Revisión en Curso"
+  },
+  "Dashboard nur auf diesem Laptop erreichbar": {
+    "en": "Dashboard Only Accessible on This Laptop",
+    "es": "El Panel de Control Solo Es Accesible en Esta Laptop"
+  },
+  "Neueste Mod-Fälle": {
+    "en": "Latest Mod Cases",
+    "es": "Últimos Casos de Mods"
+  },
+  "Verdächtige Inhalte und zufällige Stichproben": {
+    "en": "Suspicious Content & Random Samples",
+    "es": "Contenido Sospechoso y Muestras Aleatorias"
+  },
+  "Alle Fälle": {
+    "en": "All Cases",
+    "es": "Todos los Casos"
+  },
+  "Hier ist noch alles ruhig.": {
+    "en": "Everything is quiet right now.",
+    "es": "Ahora mismo todo está tranquilo."
+  },
+  "Sobald die Einrichtung steht, erscheinen hier die ersten Bewertungen.": {
+    "en": "The first reviews will appear here once setup is complete.",
+    "es": "Las primeras reseñas aparecerán aquí una vez que se complete la configuración."
+  },
+  "Echte Fälle, nachvollziehbare Entscheidungen.": {
+    "en": "Real Cases, Traceable Decisions.",
+    "es": "Casos Reales, Decisiones Trazables."
+  },
+  "Die erste Prüfung startet deine Statistik": {
+    "en": "The first review starts your statistics.",
+    "es": "La primera revisión inicia tu estadística."
+  },
+  "NUTZER / NACHRICHT": {
+    "en": "USER / MESSAGE",
+    "es": "USUARIO / MENSAJE"
+  },
+  "BEWERTUNG": {
+    "en": "RATING",
+    "es": "CALIFICACIÓN"
+  },
+  "REGEL": {
+    "en": "RULE",
+    "es": "REGLA"
+  },
+  "ZEIT": {
+    "en": "TIME",
+    "es": "TIEMPO"
+  },
+  "[Nachricht ohne Text]": {
+    "en": "[Empty Message]",
+    "es": "[Mensaje Vacío]"
+  },
+  "Stichprobe / Prüfung": {
+    "en": "Sample / Review",
+    "es": "Muestra / Revisión"
+  },
+  "Gib zwei verschiedene Discord-IDs oder Erwähnungen ein.": {
+    "en": "Enter two different Discord IDs or mentions.",
+    "es": "Introduce dos IDs de Discord diferentes o menciones."
+  },
+  "Die Accounts sind bereits verknüpft.": {
+    "en": "The accounts are already linked.",
+    "es": "Las cuentas ya están vinculadas."
+  },
+  "Accounts verknüpft.": {
+    "en": "Accounts linked.",
+    "es": "Cuentas vinculadas."
+  },
+  "Aktualisieren": {
+    "en": "Update",
+    "es": "Actualizar"
+  },
+  "Suche nach Discord-ID, Erwähnung oder bekanntem Namen.": {
+    "en": "Search by Discord ID, mention, or known name.",
+    "es": "Busca por ID de Discord, mención o nombre conocido."
+  },
+  "Accounts verknüpfen": {
+    "en": "Link accounts",
+    "es": "Conectar cuentas"
+  },
+  "Gehören beide Accounts bereits zu Pools, werden diese zusammengeführt.": {
+    "en": "If both accounts already belong to groups, their groups will be merged.",
+    "es": "Si ambas cuentas ya pertenecen a grupos, se unirán los dos grupos."
+  },
+  "Hauptaccount": {
+    "en": "Main account",
+    "es": "Cuenta principal"
+  },
+  "Alt-Account": {
+    "en": "Alt account",
+    "es": "Cuenta alternativa"
+  },
+  "Hinzufügen": {
+    "en": "Add",
+    "es": "Añadir"
+  },
+  "Account suchen": {
+    "en": "Search account",
+    "es": "Buscar cuenta"
+  },
+  "Discord-ID oder @Name": {
+    "en": "Discord ID or @Name",
+    "es": "ID de Discord o @Nombre"
+  },
+  "Pools werden geladen …": {
+    "en": "Loading linked accounts…",
+    "es": "Cargando cuentas vinculadas…"
+  },
+  "Kein passender Pool": {
+    "en": "No matching account group",
+    "es": "Ningún grupo coincide con la búsqueda"
+  },
+  "Noch keine verknüpften Accounts": {
+    "en": "No linked accounts yet",
+    "es": "Aún no hay cuentas conectadas"
+  },
+  "Versuche die vollständige Discord-ID.": {
+    "en": "Try the full Discord ID.",
+    "es": "Intenta la ID de Discord completa."
+  },
+  "Trage oben die beiden Accounts ein.": {
+    "en": "Enter the two accounts above.",
+    "es": "Introduce las dos cuentas arriba."
+  },
+  "Account": {
+    "en": "Account",
+    "es": "Cuenta"
+  },
+  "Discord-ID": {
+    "en": "Discord ID",
+    "es": "ID de Discord"
+  },
+  "Name unbekannt": {
+    "en": "Name unknown",
+    "es": "Nombre desconocido"
+  },
+  "Jeder Fall hat Kontext.": {
+    "en": "Every case has context.",
+    "es": "Cada caso tiene contexto."
+  },
+  "MOD-FÄLLE": {
+    "en": "MOD CASES",
+    "es": "CASOS DE MODERACIÓN"
+  },
+  "Prüfe die Entscheidung. Gib Feedback. Mach V-Mod besser.": {
+    "en": "Review the decision. Provide feedback. Improve V-Mod.",
+    "es": "Revisa la decisión. Proporciona feedback. Mejora V-Mod."
+  },
+  "KI-Fälle": {
+    "en": "AI Cases",
+    "es": "Casos de IA"
+  },
+  "Offene Meldungen": {
+    "en": "Open Reports",
+    "es": "Informes Abiertos"
+  },
+  "Alle Meldungen": {
+    "en": "All Reports",
+    "es": "Todos los Informes"
+  },
+  "Offene KI-Fälle": {
+    "en": "Open AI Cases",
+    "es": "Casos de IA Abiertos"
+  },
+  "Bewertet": {
+    "en": "Rated",
+    "es": "Calificados"
+  },
+  "Stichproben": {
+    "en": "Samples",
+    "es": "Muestras"
+  },
+  "Fehler": {
+    "en": "Errors",
+    "es": "Errores"
+  },
+  "User, ID oder Nachricht …": {
+    "en": "User, ID or Message …",
+    "es": "Usuario, ID o Mensaje …"
+  },
+  "Fälle werden geladen …": {
+    "en": "Cases loading …",
+    "es": "Cargando casos …"
+  },
+  "Fälle · Seite": {
+    "en": "Cases · Page",
+    "es": "Casos · Página"
+  },
+  "Zurück": {
+    "en": "Back",
+    "es": "Atrás"
+  },
+  "Weiter": {
+    "en": "Forward",
+    "es": "Adelante"
+  },
+  "Keine passenden Fälle.": {
+    "en": "No matching cases.",
+    "es": "No hay casos coincidentes."
+  },
+  "Keine Fälle in dieser Ansicht.": {
+    "en": "No cases in this view.",
+    "es": "No cases in this view."
+  },
+  "Versuche einen anderen Namen, eine ID oder einen Suchbegriff.": {
+    "en": "Try a different name, ID, or search term.",
+    "es": "Try a different name, ID, or search term."
+  },
+  "Die Fälle erscheinen hier, sobald der verbundene Bot Nachrichten geprüft hat.": {
+    "en": "Cases appear here once the connected bot has reviewed the messages.",
+    "es": "Cases appear here once the connected bot has reviewed the messages."
+  },
+  "Regel erstellt und Fall zugeordnet.": {
+    "en": "Rule created and case assigned.",
+    "es": "Rule created and case assigned."
+  },
+  "Feedback gespeichert.": {
+    "en": "Feedback saved.",
+    "es": "Feedback saved."
+  },
+  "· keine dauerhafte Bildkopie": {
+    "en": "· No permanent image copy.",
+    "es": "· No permanent image copy."
+  },
+  "Berücksichtigten Gesprächskontext anzeigen (": {
+    "en": "Considered conversation context (",
+    "es": "Considered conversation context ("
+  },
+  "KI-BEWERTUNG": {
+    "en": "AI ASSESSMENT",
+    "es": "AI ASSESSMENT"
+  },
+  "Keine konkrete Regel": {
+    "en": "No specific rule.",
+    "es": "No specific rule."
+  },
+  "Vorschlag": {
+    "en": "Suggestion.",
+    "es": "Suggestion."
+  },
+  "KI-Einschätzung": {
+    "en": "AI assessment.",
+    "es": "AI assessment."
+  },
+  "Modus": {
+    "en": "Mode.",
+    "es": "Mode."
+  },
+  "Die KI-Einschätzung ist keine gemessene Trefferwahrscheinlichkeit.": {
+    "en": "The AI assessment is not a measured hit probability.",
+    "es": "The AI assessment is not a measured hit probability."
+  },
+  "Erfolgreich": {
+    "en": "Success.",
+    "es": "Success."
+  },
+  "Ausgang unbestätigt": {
+    "en": "Outcome unconfirmed.",
+    "es": "Outcome unconfirmed."
+  },
+  "Protokoll:": {
+    "en": "Log:",
+    "es": "Log:"
+  },
+  "Originalnachricht öffnen": {
+    "en": "Open Original Message",
+    "es": "Abrir Mensaje Original"
+  },
+  "Nach einer Löschung funktioniert der Sprunglink nicht mehr. Der Text oben bleibt bis zur eingestellten Löschfrist erhalten.": {
+    "en": "The jump link no longer works after deletion. The text above remains until the set deletion period expires.",
+    "es": "El enlace de salto ya no funciona después de la eliminación. El texto anterior permanece hasta que finalice el período de eliminación establecido."
+  },
+  "Deine Einschätzung zählt.": {
+    "en": "Your assessment matters.",
+    "es": "Tu evaluación es importante."
+  },
+  "Feedback beeinflusst spätere Bewertungen. Es löst keine nachträgliche Strafe aus.": {
+    "en": "Feedback influences subsequent reviews. It does not trigger retroactive punishment.",
+    "es": "El feedback influye en las revisiones posteriores. No desencadena una sanción retroactiva."
+  },
+  "Bewertet:": {
+    "en": "Rated:",
+    "es": "Puntuado:"
+  },
+  "Kommentar (optional)": {
+    "en": "Comment (optional)",
+    "es": "Comentario (opcional)"
+  },
+  "Zum Beispiel: Die beiden kennen sich und necken sich nur.": {
+    "en": "For example: The two know each other and are just teasing each other.",
+    "es": "Por ejemplo: Se conocen y se están gastándose bromas."
+  },
+  "Richtig kategorisiert": {
+    "en": "Correctly Categorized",
+    "es": "Categorizado Correctamente"
+  },
+  "Falsche Kategorie": {
+    "en": "Incorrect Category",
+    "es": "Categoría Incorrecta"
+  },
+  "Kein Verstoß": {
+    "en": "No Violation",
+    "es": "No Violación"
+  },
+  "Fehlender Kontext": {
+    "en": "Missing Context",
+    "es": "Falta de Contexto"
+  },
+  "Korrigierte Regel": {
+    "en": "Corrected Rule",
+    "es": "Regla Corregida"
+  },
+  "Neue Regelkategorie …": {
+    "en": "New Rule Category …",
+    "es": "Nueva Categoría de Regla …"
+  },
+  "Name": {
+    "en": "Name",
+    "es": "Nombre"
+  },
+  "Regelbeschreibung": {
+    "en": "Rule Description",
+    "es": "Descripción de la Regla"
+  },
+  "Regel anlegen und zuordnen": {
+    "en": "Create and Assign Rule",
+    "es": "Crear y Asignar Regla"
+  },
+  "Kategorie speichern": {
+    "en": "Save Category",
+    "es": "Guardar Categoría"
+  },
+  "Gute Moderation lernt dazu.": {
+    "en": "Good Moderation Learns From It",
+    "es": "Una Buena Moderación Aprende de Ella"
+  },
+  "LERNPHASE": {
+    "en": "LEARNING PHASE",
+    "es": "FASE DE APRENDIZAJE"
+  },
+  "Dein Feedback wird zum Maßstab. Nicht die Anzahl vergangener Tage.": {
+    "en": "Your Feedback is the Benchmark. Not the Number of Past Days.",
+    "es": "Tu Feedback es el Estándar. No el Número de Días Pasados."
+  },
+  "Beobachten": {
+    "en": "Monitor",
+    "es": "Monitorear"
+  },
+  "Nachrichten und Bilder prüfen, Auffälligkeiten und Stichproben sammeln.": {
+    "en": "Review Messages and Images, Collect Anomalies and Spot Checks.",
+    "es": "Revisar Mensajes e Imágenes, Recopilar Anomalías y Pruebas Aleatorias."
+  },
+  "Feedback geben": {
+    "en": "Provide Feedback",
+    "es": "Proporcionar Feedback"
+  },
+  "Bewertungen bestätigen oder korrigieren. Ohne Feedback keine Freigabe.": {
+    "en": "Confirm or Correct Ratings. No Approval Without Feedback.",
+    "es": "Confirmar o Corregir Calificaciones. No Aprobación Sin Feedback."
+  },
+  "Gezielt freigeben": {
+    "en": "Release Specifically",
+    "es": "Liberar Específicamente"
+  },
+  "Zuverlässige Regeln einzeln aktivieren. Unklare Fälle bleiben beim Team.": {
+    "en": "Activate Reliable Rules Individually. Unclear Cases Remain with the Team.",
+    "es": "Activar Individualmente Reglas Confiables. Los Casos Poco Claros Permanecen con el Equipo."
+  },
+  "Geprüfte KI-Treffer": {
+    "en": "Verified AI Hits",
+    "es": "Impactos de IA Verificados"
+  },
+  "Aktuelle Regeln & aktuelles Modell": {
+    "en": "Current Rules & Current Model",
+    "es": "Reglas Actuales & Modelo Actual"
+  },
+  "Davon bestätigt": {
+    "en": "Confirmed findings",
+    "es": "Detecciones confirmadas"
+  },
+  "Stichprobe · keine garantierte Gesamtgenauigkeit": {
+    "en": "Sample · No Guaranteed Overall Accuracy",
+    "es": "Muestra · No Precisión General Garantizada"
+  },
+  "Regeln bereit zur Freigabe": {
+    "en": "Rules Ready for Release",
+    "es": "Reglas Listas para Liberar"
+  },
+  "Mindestens 20 Treffer pro Regel erforderlich": {
+    "en": "At Least 20 Hits Per Rule Required",
+    "es": "Se Requisitan Al Menos 20 Impactos por Regla"
+  },
+  "Fortschritt je Regel": {
+    "en": "Progress per Rule",
+    "es": "Progreso por Regla"
+  },
+  "Die letzten bis zu 200 bewerteten Fälle der aktuellen Konfiguration": {
+    "en": "The last up to 200 assessed cases of the current configuration",
+    "es": "Los últimos hasta 200 casos evaluados de la configuración actual"
+  },
+  "Fälle prüfen": {
+    "en": "Review Cases",
+    "es": "Revisar Casos"
+  },
+  "geprüfte Treffer ·": {
+    "en": "Assessed Hits ·",
+    "es": "Impactos Evaluados ·"
+  },
+  "übersehene Verstöße in der Stichprobe": {
+    "en": "Missed Violations in Sample",
+    "es": "Violaciones Perdidas en Muestra"
+  },
+  "Bereit": {
+    "en": "Ready",
+    "es": "Listo"
+  },
+  "Sammelt Feedback": {
+    "en": "Collecting Feedback",
+    "es": "Recopilando Feedback"
+  },
+  "Unauffällige Nachrichten mitprüfen": {
+    "en": "Review Non-Flagging Messages",
+    "es": "Revisar Mensajes No Marcados"
+  },
+  "So fallen auch übersehene Verstöße auf.": {
+    "en": "Sampling can reveal missed violations.",
+    "es": "El muestreo permite detectar infracciones pasadas por alto."
+  },
+  "Dieser Anteil unauffälliger Bewertungen landet zusätzlich in der Fallliste und im Mod-Channel.": {
+    "en": "This percentage of unflagged messages also appears in the case list and staff channel.",
+    "es": "Este porcentaje de mensajes sin alertas también aparece en la lista de casos y en el canal del equipo."
+  },
+  "Stichprobe speichern": {
+    "en": "Save sample rate",
+    "es": "Guardar porcentaje de muestreo"
+  },
+  "Du gibst den Startschuss.": {
+    "en": "You choose when to enable automation.",
+    "es": "Tú decides cuándo activar la moderación automática."
+  },
+  "Die Automatik schaltet sich nie allein ein.": {
+    "en": "Automatic moderation requires your approval.",
+    "es": "La moderación automática requiere tu aprobación."
+  },
+  "Mindestens 20 geprüfte Treffer, 95 % Bestätigung und keine übersehenen Verstöße in der aktuellen Stichprobe. Danach die gewünschte Regel unter „Regelwerk“ freigeben.": {
+    "en": "Review at least 20 findings, confirm at least 95%, and check that the current sample has no missed violations. Then enable the rule under Rules.",
+    "es": "Revisa al menos 20 detecciones, confirma el 95 % o más y comprueba que no haya infracciones omitidas en la muestra actual. Después, activa la regla en Reglas."
+  },
+  "Automatische Moderation aktivieren?": {
+    "en": "Enable automatic moderation?",
+    "es": "¿Activar la moderación automática?"
+  },
+  "Freigegebene Regeln dürfen ihre hinterlegte Maßnahme ausführen. Die Voraussetzungen werden vor dem Wechsel geprüft.": {
+    "en": "Approved rules can carry out their configured actions. Requirements are checked before switching modes.",
+    "es": "Las reglas aprobadas podrán aplicar sus medidas configuradas. Los requisitos se comprueban antes de cambiar de modo."
+  },
+  "Automatik aktivieren": {
+    "en": "Enable Auto",
+    "es": "Activar Automático"
+  },
+  "Nur beobachten": {
+    "en": "Just Observe",
+    "es": "Solo Observar"
+  },
+  "Das Modell wird nicht neu trainiert. Bestätigte und korrigierte Beispiele werden bei späteren Prüfungen als Kontext mitgegeben. Regel- oder Modelländerungen starten eine neue Bewertungsbasis. Alte Fälle bleiben sichtbar, zählen aber nicht zur neuen Freigabe. Automatik startet nach einem Neustart immer wieder in der Lernphase.": {
+    "en": "The model is not retrained. Confirmed and corrected examples will be provided as context in subsequent reviews. Rule or model changes start a new evaluation basis. Old cases remain visible but do not count towards the new approval. Auto starts again in the learning phase after a restart.",
+    "es": "El modelo no se vuelve a entrenar. Los ejemplos confirmados y corregidos se proporcionarán como contexto en las revisiones posteriores. Los cambios en las reglas o el modelo inician una nueva base de evaluación. Los casos antiguos permanecen visibles pero no cuentan para la nueva aprobación. Automático vuelve a comenzar en la fase de aprendizaje después de un reinicio."
+  },
+  "Regeln übernommen.": {
+    "en": "Rules Applied",
+    "es": "Reglas Aplicadas"
+  },
+  "Regeln importieren": {
+    "en": "Import Rules",
+    "es": "Importar Reglas"
+  },
+  "Originaltext": {
+    "en": "Original Text",
+    "es": "Texto Original"
+  },
+  "Eine Regel oder das gesamte Regelwerk einfügen. Nummerierungen und Ausnahmen kannst du mitkopieren.": {
+    "en": "Insert a rule or the entire rule set. You can copy over numbering and exceptions.",
+    "es": "Inserta una regla o todo el conjunto de reglas. Puedes copiar la numeración y las excepciones."
+  },
+  "Originaltext anzeigen": {
+    "en": "Show Original Text",
+    "es": "Mostrar Texto Original"
+  },
+  "Entwurf": {
+    "en": "Draft",
+    "es": "Borrador"
+  },
+  "Regelname": {
+    "en": "Rule Name",
+    "es": "Nombre de la Regla"
+  },
+  "Beschreibung": {
+    "en": "Description",
+    "es": "Descripción"
+  },
+  "Ausgewählte Regeln werden ergänzt. Sie starten mit „Nur prüfen“. Beim Speichern beginnt die Lernphase für das geänderte Regelwerk.": {
+    "en": "Selected rules are supplemented. They start with ‘Just Check’. Saving begins the learning phase for the modified rule set.",
+    "es": "Las reglas seleccionadas se complementan. Comienzan con ‘Solo Revisar’. Guardar inicia la fase de aprendizaje para el conjunto de reglas modificado."
+  },
+  "Zurück zum Text": {
+    "en": "Back to Text",
+    "es": "Volver al Texto"
+  },
+  "Entwürfe erstellen": {
+    "en": "Create Drafts",
+    "es": "Crear Borradores"
+  },
+  "Deine Regeln geben den Ton an.": {
+    "en": "Your Rules Set the Tone.",
+    "es": "Tus Reglas Establecen el Tono."
+  },
+  "REGELWERK": {
+    "en": "RULE SET",
+    "es": "JUEGO DE REGLAS"
+  },
+  "Text importieren": {
+    "en": "Import Text",
+    "es": "Importar Texto"
+  },
+  "Regel hinzufügen": {
+    "en": "Add Rule",
+    "es": "Añadir Regla"
+  },
+  "Klare Grenzen, nachvollziehbare Maßnahmen und Platz für euren Humor.": {
+    "en": "Clear boundaries, traceable measures and room for your humor.",
+    "es": "Límites claros, medidas rastreables y espacio para tu humor."
+  },
+  "Die fünf Startregeln sind Vorschläge. Passe sie an eure tatsächlichen Serverregeln an. Änderungen an Regeln, Modellen oder Prüfkontext setzen die Lernbasis zurück.": {
+    "en": "The five starting rules are suggestions. Adapt them to your actual server rules. Changes to rules, models or review context reset the learning base.",
+    "es": "Las cinco reglas iniciales son sugerencias. Adapta las reglas, modelos o contextos de revisión a tus reglas de servidor reales. Los cambios en las reglas, modelos o contextos de revisión restablecen la base de aprendizaje."
+  },
+  "Bei Freigabe": {
+    "en": "Upon Release",
+    "es": "Al Liberar"
+  },
+  "Kann aktiviert werden": {
+    "en": "Can be enabled",
+    "es": "Puede activarse"
+  },
+  "Zuerst Feedback in der Lernphase sammeln": {
+    "en": "First collect feedback in the learning phase",
+    "es": "Primero, recolecta comentarios en la fase de aprendizaje"
+  },
+  "Automatisch handeln": {
+    "en": "Act automatically",
+    "es": "Actúa automáticamente"
+  },
+  "/ 20 geprüfte Treffer · Freigabe noch gesperrt": {
+    "en": "/ 20 reviewed findings · approval pending",
+    "es": "/ 20 detecciones revisadas · aprobación pendiente"
+  },
+  "Regel bearbeiten": {
+    "en": "Edit Rule",
+    "es": "Editar Regla"
+  },
+  "Neue Regel": {
+    "en": "New Rule",
+    "es": "Nueva Regla"
+  },
+  "Was genau ist verboten – und was erlaubt?": {
+    "en": "What is exactly forbidden – and what is allowed?",
+    "es": "¿Qué está exactamente prohibido – y qué está permitido?"
+  },
+  "Konkrete Grenzen und Ausnahmen helfen mehr als allgemeine Begriffe.": {
+    "en": "Concrete boundaries and exceptions help more than general terms.",
+    "es": "Los límites y excepciones concretos ayudan más que los términos generales."
+  },
+  "Maßnahme nach Freigabe": {
+    "en": "Action after Release",
+    "es": "Acción después de Liberar"
+  },
+  "Eine Verwarnung ist eine private Nachricht. Löschen und Timeout sind separate Maßnahmen. Dauerhafte Bans sind nicht vorgesehen.": {
+    "en": "A warning is a private message. Delete and timeout are separate actions. Permanent bans are not foreseen.",
+    "es": "Una advertencia es un mensaje privado. Eliminar y tiempo de espera son acciones separadas. Los baneos permanentes no están contemplados."
+  },
+  "Regel entfernen?": {
+    "en": "Remove Rule?",
+    "es": "¿Eliminar Regla?"
+  },
+  "Regel entfernen": {
+    "en": "Remove Rule",
+    "es": "Eliminar Regla"
+  },
+  "Entfernen": {
+    "en": "Remove",
+    "es": "Eliminar"
+  },
+  "Regel speichern": {
+    "en": "Save Rule",
+    "es": "Guardar Regla"
+  },
+  "Channels": {
+    "en": "Channels",
+    "es": "Canales"
+  },
+  "Nutzer-ID": {
+    "en": "User ID",
+    "es": "ID de Usuario"
+  },
+  "Manuell hinterlegte ID": {
+    "en": "Manually Defined ID",
+    "es": "ID Definida Manualmente"
+  },
+  "Du bestimmst, wo Schluss ist.": {
+    "en": "You decide where it ends.",
+    "es": "Tú decides dónde termina."
+  },
+  "AUSNAHMEN": {
+    "en": "EXCEPTIONS",
+    "es": "EXCEPCIONES"
+  },
+  "Ausnahmen speichern": {
+    "en": "Save Exceptions",
+    "es": "Guardar Excepciones"
+  },
+  "Ausgeschlossene Inhalte werden nicht an die KI übertragen – auch nicht als Gesprächskontext.": {
+    "en": "Excluded content is not passed to the AI – not even as conversation context.",
+    "es": "El contenido excluido no se transmite al IA – ni siquiera como contexto de conversación."
+  },
+  "Rollen": {
+    "en": "Roles",
+    "es": "Roles"
+  },
+  "Nutzer": {
+    "en": "Users",
+    "es": "Usuarios"
+  },
+  "Kategorien schließen auch ihre Channels und Threads aus.": {
+    "en": "Categories exclude their channels and threads.",
+    "es": "Las categorías excluyen sus canales y hilos."
+  },
+  "Eine einzige ausgeschlossene Rolle reicht aus.": {
+    "en": "A single excluded role is sufficient.",
+    "es": "Un solo rol excluido es suficiente."
+  },
+  "Ganze Nutzer unabhängig von ihren Rollen ausnehmen.": {
+    "en": "Exclude all users regardless of their roles.",
+    "es": "Excluir a todos los usuarios independientemente de sus roles."
+  },
+  "Discord-ID hinzufügen": {
+    "en": "Add Discord ID",
+    "es": "Añadir ID de Discord"
+  },
+  "· Kategorie": {
+    "en": "Category",
+    "es": "Category"
+  },
+  "Noch keine Nutzer ausgeschlossen.": {
+    "en": "No users excluded yet.",
+    "es": "No users excluded yet."
+  },
+  "Noch keine passenden Einträge.": {
+    "en": "No matching entries found.",
+    "es": "No matching entries found."
+  },
+  "Du kannst eine Discord-ID oben manuell hinzufügen.": {
+    "en": "You can manually add a Discord ID at the top.",
+    "es": "You can manually add a Discord ID at the top."
+  },
+  "Verbinde den Bot und wähle einen Server. Channels und Rollen werden dann automatisch geladen.": {
+    "en": "Connect the bot and choose a server. Channels and roles will then be automatically loaded.",
+    "es": "Connect the bot and choose a server. Channels and roles will then be automatically loaded."
+  },
+  "Bot-Nachrichten, Webhooks und der Protokoll-Channel werden grundsätzlich übersprungen. Nutzer-IDs kopierst du in Discord bei eingeschaltetem Entwicklermodus per Rechtsklick → „Nutzer-ID kopieren“. Änderungen gelten nach dem Speichern.": {
+    "en": "Bot messages, webhooks, and the log channel are generally skipped. You copy user IDs in Discord with developer mode enabled by right-clicking → 'Copy User ID'. Changes take effect after saving.",
+    "es": "Bot messages, webhooks, and the log channel are generally skipped. You copy user IDs in Discord with developer mode enabled by right-clicking → 'Copy User ID'. Changes take effect after saving."
+  },
+  "PNG, JPG oder WebP bis 5 MB auswählen.": {
+    "en": "Select PNG, JPG or WebP up to 5 MB.",
+    "es": "Select PNG, JPG or WebP up to 5 MB."
+  },
+  "Lokale KI mit Ollama": {
+    "en": "Local AI with Ollama",
+    "es": "Local AI with Ollama"
+  },
+  "KI & TESTBEREICH": {
+    "en": "AI & TEST AREA",
+    "es": "AI & TEST AREA"
+  },
+  "Einrichtung nötig": {
+    "en": "Setup required",
+    "es": "Setup required"
+  },
+  "Modell und Ausgabelimit für die Verarbeitung auf deinem Rechner.": {
+    "en": "Model and output limit for processing on your computer.",
+    "es": "Model and output limit for processing on your computer."
+  },
+  "Verbindung & Modell": {
+    "en": "Connection & Model",
+    "es": "Connection & Model"
+  },
+  "KI-Einstellungen gespeichert.": {
+    "en": "AI settings saved.",
+    "es": "AI settings saved."
+  },
+  "Modellname": {
+    "en": "Model name",
+    "es": "Model name"
+  },
+  "Ein Modell wählen, das strukturierte Antworten sowie Text und Bilder unterstützt.": {
+    "en": "Choose a model that supports structured answers, text, and images.",
+    "es": "Choose a model that supports structured answers, text, and images."
+  },
+  "Lokale Ollama-Adresse": {
+    "en": "Local Ollama address",
+    "es": "Local Ollama address"
+  },
+  "Ausgabelimit pro Moderationsprüfung": {
+    "en": "Output token limit per review",
+    "es": "Límite de tokens de salida por revisión"
+  },
+  "256 bis 4.096 Tokens. Längere Antworten können mehr Zeit brauchen.": {
+    "en": "256 to 4096 Tokens. Longer responses may take longer.",
+    "es": "De 256 a 4096 Tokens. Las respuestas más largas pueden tardar más."
+  },
+  "Ollama installieren": {
+    "en": "Install Ollama",
+    "es": "Instalar Ollama"
+  },
+  "und anschließend im Terminal": {
+    "en": "and then in the terminal",
+    "es": "y luego en el terminal"
+  },
+  "ausführen. Das Modell wird separat heruntergeladen.": {
+    "en": "execute. The model is downloaded separately.",
+    "es": "ejecutar. El modelo se descarga por separado."
+  },
+  "Speichern": {
+    "en": "Save",
+    "es": "Guardar"
+  },
+  "KI antwortet. Verbindung erfolgreich geprüft.": {
+    "en": "AI is responding. Connection verified.",
+    "es": "La IA está respondiendo. Conexión verificada."
+  },
+  "Gespeicherte KI testen": {
+    "en": "Test Saved AI",
+    "es": "Probar IA Guardada"
+  },
+  "Der Verbindungstest schickt einen harmlosen Beispielsatz an das gespeicherte Modell.": {
+    "en": "The connection test sends a harmless example sentence to the saved model.",
+    "es": "La prueba de conexión envía una oración de ejemplo inofensiva al modelo guardado."
+  },
+  "Einmal ausprobieren.": {
+    "en": "Try it out.",
+    "es": "Pruébalo."
+  },
+  "Eigener Testinhalt. Keine Discord-Nachricht, keine Strafe und kein Lernbeispiel.": {
+    "en": "Custom Test Content. No Discord message, no penalty, no learning example.",
+    "es": "Contenido de Prueba Personalizado. Sin mensaje de Discord, sin penalización, sin ejemplo de aprendizaje."
+  },
+  "Testnachricht": {
+    "en": "Test Message",
+    "es": "Mensaje de Prueba"
+  },
+  "Wie würde V-Mod diese Nachricht bewerten?": {
+    "en": "How would V-Mod rate this message?",
+    "es": "¿Cómo calificaría V-Mod este mensaje?"
+  },
+  "Bild hinzufügen": {
+    "en": "Add Image",
+    "es": "Añadir Imagen"
+  },
+  "Testbild entfernen": {
+    "en": "Remove Test Image",
+    "es": "Eliminar Imagen de Prueba"
+  },
+  "Testen": {
+    "en": "Test",
+    "es": "Probar"
+  },
+  "Der Test nutzt die gespeicherte KI und zählt zum Tageslimit.": {
+    "en": "The test uses the stored AI and counts towards the daily limit.",
+    "es": "La prueba utiliza la IA almacenada y cuenta hacia el límite diario."
+  },
+  "Bewertung": {
+    "en": "Rating",
+    "es": "Calificación"
+  },
+  "% KI-Einschätzung ·": {
+    "en": "% AI Assessment ·",
+    "es": "% Evaluación de la IA ·"
+  },
+  "Keine gemessene Wahrscheinlichkeit": {
+    "en": "No Measured Probability",
+    "es": "No Probabilidad Medida"
+  },
+  "Platz für einen Probelauf.": {
+    "en": "Space for a Trial Run.",
+    "es": "Espacio para una Prueba."
+  },
+  "Die Begründung erscheint hier.": {
+    "en": "The justification appears here.",
+    "es": "La justificación aparece aquí."
+  },
+  "Bring V-Mod auf deinen Server.": {
+    "en": "Bring V-Mod to your Server.",
+    "es": "Trae V-Mod a tu Servidor."
+  },
+  "VERBINDUNGEN": {
+    "en": "CONNECTIONS",
+    "es": "CONEXIONES"
+  },
+  "Einmal einrichten. Danach läuft alles hier im Dashboard.": {
+    "en": "Set up once. Then everything runs here in the dashboard.",
+    "es": "Configurar una vez. Luego todo funciona aquí en el panel."
+  },
+  "Discord-App erstellen": {
+    "en": "Create Discord App",
+    "es": "Crear Aplicación de Discord"
+  },
+  "Im Developer Portal „New Application“ wählen und den Bot „V-Mod“ nennen.": {
+    "en": "In the Developer Portal select ‘New Application’ and name the bot ‘V-Mod’.",
+    "es": "En el Portal de Desarrolladores, seleccione ‘Nueva Aplicación’ y nombre al bot ‘V-Mod’."
+  },
+  "Nachrichten-Zugriff erlauben": {
+    "en": "Allow Message Access",
+    "es": "Permitir Acceso a Mensajes"
+  },
+  "Unter „Bot“ den „Message Content Intent“ einschalten und den Bot-Token kopieren.": {
+    "en": "Under ‘Bot’ enable ‘Message Content Intent’ and copy the bot token.",
+    "es": "En ‘Bot’, habilite ‘Message Content Intent’ y copie el token del bot."
+  },
+  "Verbinden & einladen": {
+    "en": "Connect & Invite",
+    "es": "Conectar y Invitar"
+  },
+  "Token unten speichern, Bot verbinden, einladen und Server mit Protokoll-Channel wählen.": {
+    "en": "Save Token below, connect the Bot, invite it, and select a server with a Protocol Channel.",
+    "es": "Guardar el Token abajo, conectar el Bot, invitarlo y seleccionar un servidor con un Canal de Protocolo."
+  },
+  "Ein eigener Bot für deine Community.": {
+    "en": "Your own Bot for your Community.",
+    "es": "Tu propio Bot para tu Comunidad."
+  },
+  "Online": {
+    "en": "Online",
+    "es": "En línea"
+  },
+  "Offline": {
+    "en": "Offline",
+    "es": "Fuera de línea"
+  },
+  "Bot-Token gespeichert.": {
+    "en": "Bot Token saved.",
+    "es": "Token del Bot guardado."
+  },
+  "Discord Developer Portal öffnen": {
+    "en": "Open Discord Developer Portal",
+    "es": "Abrir el Portal de Desarrolladores de Discord"
+  },
+  "Bot-Token": {
+    "en": "Bot Token",
+    "es": "Token del Bot"
+  },
+  "Ein Token ist gespeichert. Zum Ersetzen zuerst den Bot trennen.": {
+    "en": "A Token has been saved. To replace, first disconnect the Bot.",
+    "es": "Se ha guardado un Token. Para reemplazarlo, primero desconecte el Bot."
+  },
+  "Den Token nur in dieses lokale Feld eingeben.": {
+    "en": "Only enter the Token in this local field.",
+    "es": "Solo ingrese el Token en este campo local."
+  },
+  "•••••••• · gespeichert": {
+    "en": "•••••••• · saved",
+    "es": "•••••••• · guardado"
+  },
+  "Bot-Token einfügen": {
+    "en": "Paste Bot Token",
+    "es": "Pegar Token del Bot"
+  },
+  "Token speichern": {
+    "en": "Save Token",
+    "es": "Guardar Token"
+  },
+  "Bot getrennt.": {
+    "en": "Bot disconnected.",
+    "es": "Bot desconectado."
+  },
+  "Trennen": {
+    "en": "Disconnect",
+    "es": "Desconectar"
+  },
+  "Discord-Bot verbunden.": {
+    "en": "Discord Bot connected.",
+    "es": "Bot de Discord conectado."
+  },
+  "Bot verbinden": {
+    "en": "Connect Bot",
+    "es": "Conectar Bot"
+  },
+  "Application-ID für die Einladung": {
+    "en": "Invitation Application ID",
+    "es": "ID de Aplicación para Invitación"
+  },
+  "Steht im Developer Portal unter General Information. Nach dem Verbinden automatisch ausgefüllt.": {
+    "en": "Found in the Developer Portal under General Information. Automatically filled after connection.",
+    "es": "Encontrada en el Portal del Desarrollador en la sección General Information. Se rellena automáticamente después de la conexión."
+  },
+  "Application-ID": {
+    "en": "Application ID",
+    "es": "ID de Aplicación"
+  },
+  "Bot zum Server einladen": {
+    "en": "Invite Bot to Server",
+    "es": "Invitar Bot al Servidor"
+  },
+  "Bot verbinden oder Application-ID eintragen, um den Einladungslink zu erstellen.": {
+    "en": "Connect the Bot or enter the Application ID to create the invitation link.",
+    "es": "Conectar el Bot o introducir la ID de Aplicación para crear el enlace de invitación."
+  },
+  "Server & Mod-Protokoll": {
+    "en": "Server & Mod Log",
+    "es": "Servidor y Registro de Mod"
+  },
+  "Hier schreibt der Bot seine Bewertungen hinein.": {
+    "en": "Here the bot writes its reviews.",
+    "es": "Aquí el bot escribe sus reseñas."
+  },
+  "Discord-Server": {
+    "en": "Discord Server",
+    "es": "Servidor de Discord"
+  },
+  "Server auswählen": {
+    "en": "Select Server",
+    "es": "Seleccionar Servidor"
+  },
+  "Privater Protokoll-Channel": {
+    "en": "Private Log Channel",
+    "es": "Canal de Registro Privado"
+  },
+  "Zum Beispiel #ki-moderation. Zugriff in Discord nur für dein Mod-Team erlauben.": {
+    "en": "For example, #ki-moderation. Allow access in Discord only for your mod team.",
+    "es": "Por ejemplo, #ki-moderación. Permitir el acceso en Discord solo para tu equipo de moderación."
+  },
+  "Auswahl speichern": {
+    "en": "Save Selection",
+    "es": "Guardar Selección"
+  },
+  "Testnachricht im Protokoll-Channel gesendet.": {
+    "en": "Test message sent to the log channel.",
+    "es": "Mensaje de prueba enviado al canal de registro."
+  },
+  "Testnachricht senden": {
+    "en": "Send Test Message",
+    "es": "Enviar Mensaje de Prueba"
+  },
+  "Server-Berechtigungen": {
+    "en": "Server Permissions",
+    "es": "Permisos del Servidor"
+  },
+  "Channels ansehen": {
+    "en": "View Channels",
+    "es": "Ver mirar Canales"
+  },
+  "Nachrichtenverlauf lesen": {
+    "en": "Read Message History",
+    "es": "Leer Historial de Mensajes"
+  },
+  "Nachrichten senden": {
+    "en": "Send Messages",
+    "es": "Enviar Mensajes"
+  },
+  "Links einbetten": {
+    "en": "Embed Links",
+    "es": "Insertar Enlaces"
+  },
+  "Nachrichten verwalten": {
+    "en": "Manage Messages",
+    "es": "Gestionar Mensajes"
+  },
+  "Mitglieder moderieren": {
+    "en": "Moderate Members",
+    "es": "Moderar Miembros"
+  },
+  "Nach Auswahl eines verbundenen Servers werden die Rechte angezeigt.": {
+    "en": "When a connected server is selected, permissions are displayed.",
+    "es": "Cuando se selecciona un servidor conectado, se muestran los permisos."
+  },
+  "Channel-Überschreibungen und Rollenhierarchie gelten zusätzlich. Die Bot-Rolle muss über den Mitgliedern stehen, die einen Timeout erhalten dürfen.": {
+    "en": "Channel overrides and role hierarchy apply in addition. The Bot role must be above the members who receive a timeout.",
+    "es": "Además, se aplican las sustituciones de canales y la jerarquía de roles. El rol del Bot debe estar por encima de los miembros que reciben un tiempo de inactividad."
+  },
+  "Ein normaler Discord-Bot kann nur Nachrichten in erreichbaren Channels prüfen. Kein Zugriff auf private DMs. Der Laptop und dieser lokale Server müssen laufen; während Standby oder Offline-Zeiten wird nichts nachträglich geprüft.": {
+    "en": "A normal Discord bot can only check messages in accessible channels. No access to private DMs. The laptop and this local server must be running; during standby or offline times, nothing is checked retroactively.",
+    "es": "Un bot de Discord normal solo puede verificar mensajes en canales accesibles. No acceso a DMs privados. La laptop y este servidor local deben estar en funcionamiento; durante los tiempos de espera o apagados, nada se verifica de forma retroactiva."
+  },
+  "Einstellungen importieren?": {
+    "en": "Import Settings?",
+    "es": "¿Importar Configuración?"
+  },
+  "Die aktuelle Konfiguration wird ersetzt. Zugangsdaten bleiben erhalten, die Lernphase wird aktiviert.": {
+    "en": "The current configuration will be replaced. Login credentials remain, the learning phase is activated.",
+    "es": "Se reemplazará la configuración actual. Las credenciales de inicio de sesión permanecerán, se activará la fase de aprendizaje."
+  },
+  "Importieren": {
+    "en": "Import",
+    "es": "Importar"
+  },
+  "Import abgeschlossen. Seite neu laden, um die Formularwerte zu aktualisieren.": {
+    "en": "Import complete. Refresh the page to update form values.",
+    "es": "Importación completa. Actualice la página para actualizar los valores del formulario."
+  },
+  "Keine gültige JSON-Datei.": {
+    "en": "Invalid JSON file.",
+    "es": "Archivo JSON inválido."
+  },
+  "Genau so, wie du es brauchst.": {
+    "en": "Just what you need.",
+    "es": "Justo lo que necesitas."
+  },
+  "EINSTELLUNGEN": {
+    "en": "SETTINGS",
+    "es": "CONFIGURACIÓN"
+  },
+  "Änderungen speichern": {
+    "en": "Save Changes",
+    "es": "Guardar Cambios"
+  },
+  "Prüfverhalten, Grenzen und Datenspeicherung an einem Ort.": {
+    "en": "Reviews: Behavior, Limits, and Data Storage in One Place.",
+    "es": "Revisiones: Comportamiento, Límites y Almacenamiento de Datos en un Solo Lugar."
+  },
+  "Was soll geprüft werden?": {
+    "en": "What to Review?",
+    "es": "¿Qué Revisar?"
+  },
+  "Bilder prüfen": {
+    "en": "Review Images",
+    "es": "Revisar Imágenes"
+  },
+  "PNG, JPG und WebP · bis 5 MB · maximal 4 pro Nachricht": {
+    "en": "PNG, JPG and WebP · up to 5 MB · Max 4 per Message",
+    "es": "PNG, JPG y WebP · hasta 5 MB · Máximo 4 por Mensaje"
+  },
+  "Bearbeitete Nachrichten prüfen": {
+    "en": "Review edited messages",
+    "es": "Revisar mensajes editados"
+  },
+  "Änderungen werden erneut bewertet.": {
+    "en": "Changes are Re-Evaluated.",
+    "es": "Los Cambios se Reevalúan."
+  },
+  "Vorherige Nachrichten als Kontext": {
+    "en": "Previous Messages as Context",
+    "es": "Mensajes Anteriores como Contexto"
+  },
+  "0 bis 12 Nachrichten, maximal 15 Minuten alt. Nur seit dem Bot-Start empfangene Inhalte.": {
+    "en": "0 to 12 Messages, Max 15 Minutes Old. Only Content Received Since Bot Start.",
+    "es": "De 0 a 12 Mensajes, Máximo 15 Minutos de Antigüedad. Solo Contenido Recibido Desde el Inicio del Bot."
+  },
+  "Videos, GIFs, Sticker, Dokumente und verlinkte Medien werden nicht vollständig analysiert. Solche Fälle kommen zur Prüfung; automatische Maßnahmen bleiben aus.": {
+    "en": "Videos, GIFs, Stickers, Documents and Linked Media are Not Fully Analyzed. Such Cases are Reviewed; Automatic Actions Remain Absent.",
+    "es": "Los Videos, GIFs, Stickers, Documentos y Medios Enlazados No se Analizan Completamente. Estos Casos se Revisan; Las Acciones Automáticas Permanecen Ausentes."
+  },
+  "Grenzen für automatische Maßnahmen": {
+    "en": "Limits for Automatic Actions",
+    "es": "Límites para Acciones Automáticas"
+  },
+  "Zusätzlich zur Lernphase. Der Wert ist keine garantierte Genauigkeit.": {
+    "en": "In Addition to the Learning Phase. The Value is Not a Guaranteed Accuracy.",
+    "es": "Además de la Fase de Aprendizaje. El Valor No es una Precisión Garantizada."
+  },
+  "Timeout-Dauer (Minuten)": {
+    "en": "Timeout duration (minutes)",
+    "es": "Duración del aislamiento (minutos)"
+  },
+  "KI-Anfragen pro Tag": {
+    "en": "AI Requests per Day",
+    "es": "Solicitudes de IA por Día"
+  },
+  "Feste Grenze: maximal 5 automatische Maßnahmen pro Minute. Bei KI-Fehlern, unvollständigen Prüfungen oder ausgeschöpftem Tageslimit wird nicht bestraft. Keine automatischen Bans.": {
+    "en": "Fixed Limit: Max 5 Automatic Actions per Minute.  In Case of AI Errors, Incomplete Reviews or Exhausted Daily Limit, No Punishment. No Automatic Bans.",
+    "es": "Límite Fijo: Máximo 5 Acciones Automáticas por Minuto. En Caso de Errores de IA, Revisiones Incompletas o Límite Diario Agotado, No Hay Castigo. No Bans Automáticos."
+  },
+  "Daten & Aufbewahrung": {
+    "en": "Data & Storage",
+    "es": "Datos & Almacenamiento"
+  },
+  "Fälle und Lernbeispiele aufbewahren (Tage)": {
+    "en": "Save cases and learning examples (days)",
+    "es": "Guardar casos y ejemplos de aprendizaje (días)"
+  },
+  "1 bis 90 Tage. Beim Speichern und anschließend stündlich werden ältere Fälle automatisch entfernt.": {
+    "en": "1 to 90 days. Older cases are automatically removed hourly while saving.",
+    "es": "De 1 a 90 días. Los casos más antiguos se eliminan automáticamente cada hora al guardar."
+  },
+  "Gespeichert werden Falltext, Kontext, Bewertung und Feedback. Unauffällige Nachrichten außerhalb der Stichprobe bleiben nur kurz im Arbeitsspeicher. Bildbytes werden nur für die Prüfung verarbeitet. Discord-Protokolle bleiben auf Discord, bis du sie dort löschst.": {
+    "en": "Case text, context, rating, and feedback are saved. Unremarkable messages outside the sample remain in memory for a short time. Image bytes are processed only for review. Discord logs remain on Discord until you delete them there.",
+    "es": "Se guardan el texto del caso, el contexto, la calificación y los comentarios. Los mensajes poco notables fuera de la muestra permanecen en la memoria por un corto tiempo. Los bytes de imagen solo se procesan para la revisión. Los registros de Discord permanecen en Discord hasta que los elimines allí."
+  },
+  "Beim Programmstart verbinden": {
+    "en": "Connect on startup",
+    "es": "Conectar al inicio"
+  },
+  "Startet zuerst den KI-Verbindungstest, danach den Bot. Kein Windows-Autostart.": {
+    "en": "First runs the AI connection test, then the bot. No Windows auto-start.",
+    "es": "Primero ejecuta la prueba de conexión de la IA, luego el bot. No inicio automático de Windows."
+  },
+  "Konfiguration sichern": {
+    "en": "Backup configuration",
+    "es": "Respalda la configuración"
+  },
+  "Deine Einstellungen zum Mitnehmen.": {
+    "en": "Your settings to take with you.",
+    "es": "Tus ajustes para llevarlos contigo."
+  },
+  "Regeln und Ausnahmen sichern. Schlüssel und Nachrichten sind nicht im Export.": {
+    "en": "Backup rules and exceptions. Keys and messages are not included in the export.",
+    "es": "Respalda las reglas y excepciones. Las claves y los mensajes no están incluidos en la exportación."
+  },
+  "JSON exportieren": {
+    "en": "Export JSON",
+    "es": "Exportar JSON"
+  },
+  "JSON importieren": {
+    "en": "Import JSON",
+    "es": "Importar JSON"
+  },
+  "Lokale Fälle eines Nutzers löschen": {
+    "en": "Delete user's local cases",
+    "es": "Borrar los casos locales del usuario"
+  },
+  "Löscht dessen lokale Fälle und Lernbeispiele. Discord-Protokolle werden nicht entfernt.": {
+    "en": "Deletes the user's local cases and learning examples. Discord logs are not removed.",
+    "es": "Borra los casos y ejemplos de aprendizaje locales del usuario. Los registros de Discord no se eliminan."
+  },
+  "Lokale Nutzerdaten löschen?": {
+    "en": "Delete local user data?",
+    "es": "¿Borrar datos locales del usuario?"
+  },
+  "Alle lokalen Fälle und Lernbeispiele dieser Nutzer-ID werden unwiderruflich gelöscht. Einträge im Discord-Protokoll bleiben bestehen.": {
+    "en": "All local cases and learning examples for this user ID will be irrevocably deleted. Discord log entries remain.",
+    "es": "Todos los casos y ejemplos de aprendizaje locales para este ID de usuario se eliminarán de forma irreversible. Los registros de Discord permanecen."
+  },
+  "Daten löschen": {
+    "en": "Delete data",
+    "es": "Borrar datos"
+  },
+  "Lokale Fälle dieses Nutzers gelöscht.": {
+    "en": "User's local cases deleted.",
+    "es": "Los casos locales del usuario borrados."
+  },
+  "Nutzerdaten löschen": {
+    "en": "Delete User Data",
+    "es": "Borrar Datos del Usuario"
+  },
+  "Was im Hintergrund passiert.": {
+    "en": "What's happening in the background.",
+    "es": "Lo que está sucediendo en segundo plano."
+  },
+  "SYSTEMPROTOKOLL": {
+    "en": "SYSTEM PROTOCOL",
+    "es": "PROTOCOLO DEL SISTEMA"
+  },
+  "Verbindungen, Änderungen und Fehler – ohne Zugangsdaten.": {
+    "en": "Connections, changes and errors – without access data.",
+    "es": "Conexiones, cambios y errores – sin datos de acceso."
+  },
+  "Letzte Ereignisse": {
+    "en": "Recent Events",
+    "es": "Eventos Recientes"
+  },
+  "Die neuesten 100 Einträge": {
+    "en": "The latest 100 entries",
+    "es": "Los 100 registros más recientes"
+  },
+  "Noch keine Ereignisse.": {
+    "en": "No events yet.",
+    "es": "Aún no hay eventos."
+  },
+  "gewählt": {
+    "en": "selected",
+    "es": "seleccionado"
+  },
+  "Rollenname oder ID suchen": {
+    "en": "Search Role Name or ID",
+    "es": "Buscar Nombre o ID de Rol"
+  },
+  "Keine passende Rolle.": {
+    "en": "No matching role found.",
+    "es": "No se encontró el rol correspondiente."
+  },
+  "Keine Rollen geladen. Prüfe die Discord-Verbindung.": {
+    "en": "No roles loaded. Check Discord connection.",
+    "es": "No se cargaron los roles. Comprueba la conexión de Discord."
+  },
+  "Audit-Ansicht": {
+    "en": "Audit View",
+    "es": "Vista de Auditoría"
+  },
+  "Verlauf": {
+    "en": "Log",
+    "es": "Registro"
+  },
+  "Konfiguration": {
+    "en": "Configuration",
+    "es": "Configuración"
+  },
+  "Fallbestätigungen für Mods": {
+    "en": "Moderation Confirmations for Mods",
+    "es": "Confirmaciones de Moderación para Mods"
+  },
+  "Hier erscheinen erfolgreiche Maßnahmen als gemeinsame V2-Karte. Für Appeals durchsucht /modfall den Maßnahmenverlauf per Mitglied oder Discord-ID.": {
+    "en": "Successful actions appear as a shared V2 card. For appeals, use /modfall to search the action history by member or Discord ID.",
+    "es": "Las acciones exitosas aparecen como una tarjeta compartida V2. Para apelaciones, utilice /modfall para buscar el historial de acciones por miembro o ID de Discord."
+  },
+  "Mod-Fallkanal": {
+    "en": "Staff case channel",
+    "es": "Canal de casos del equipo"
+  },
+  "Mod-Rollen": {
+    "en": "Mod Roles",
+    "es": "Roles de Mod"
+  },
+  "Bot-Admin-Rollen": {
+    "en": "Bot Admin Roles",
+    "es": "Roles de Administrador del Bot"
+  },
+  "Mods sehen Moderationsfälle und verknüpfte Accounts. Bot-Admins können zusätzlich Accounts verknüpfen und trennen. Der Head Admin mit Discord-Administratorrecht hat automatisch Zugriff.": {
+    "en": "Mods see moderation cases and linked accounts. Bot Admins can additionally link and unlink accounts. The Head Admin with Discord Administrator rights has automatic access.",
+    "es": "Los Mod pueden ver casos de moderación y cuentas vinculadas. Los Administradores del Bot pueden vincular y desconectar cuentas adicionalmente. El Administrador Principal con derechos de Administrador de Discord tiene acceso automático."
+  },
+  "Mod-Einstellungen speichern": {
+    "en": "Save staff settings",
+    "es": "Guardar ajustes del equipo"
+  },
+  "Discord-Protokolle": {
+    "en": "Discord Logs",
+    "es": "Registros de Discord"
+  },
+  "Wähle pro Kanal die Maßnahmen und die Felder, die dort sichtbar sein sollen. Das Dashboard zeigt auch fehlgeschlagene Maßnahmen.": {
+    "en": "Choose per channel the actions and fields that should be visible there. The dashboard also shows failed actions.",
+    "es": "Selecciona por canal las acciones y los campos que deben ser visibles allí. El panel también muestra acciones fallidas."
+  },
+  "Zielkanal": {
+    "en": "Target Channel",
+    "es": "Canal Objetivo"
+  },
+  "Maßnahmen": {
+    "en": "Actions",
+    "es": "Acciones"
+  },
+  "Sichtbare Felder": {
+    "en": "Visible Fields",
+    "es": "Campos Visibles"
+  },
+  "Kanal speichern": {
+    "en": "Save Channel",
+    "es": "Guardar Canal"
+  },
+  "Zustellung deaktivieren": {
+    "en": "Disable delivery",
+    "es": "Desactivar envío"
+  },
+  "Alle Einträge": {
+    "en": "All Entries",
+    "es": "Todas las Entradas"
+  },
+  "Aktiv": {
+    "en": "Active",
+    "es": "Activo"
+  },
+  "Fall-ID, Nutzer-ID, Moderator-ID oder Grund": {
+    "en": "Case ID, User ID, Moderator ID or Reason",
+    "es": "ID de Caso, ID de Usuario, ID de Moderador o Razón"
+  },
+  "Maßnahme": {
+    "en": "Action",
+    "es": "Acción"
+  },
+  "Alle Maßnahmen": {
+    "en": "All Actions",
+    "es": "Todas las Acciones"
+  },
+  "Ergebnis": {
+    "en": "Result",
+    "es": "Resultado"
+  },
+  "Alle Ergebnisse": {
+    "en": "All Results",
+    "es": "Todos los Resultados"
+  },
+  "Fehlgeschlagen": {
+    "en": "Failed",
+    "es": "Fallido"
+  },
+  "Suchen": {
+    "en": "Search",
+    "es": "Buscar"
+  },
+  "Filter zurücksetzen": {
+    "en": "Reset Filter",
+    "es": "Restablecer Filtro"
+  },
+  "Keine passenden Einträge.": {
+    "en": "No matching entries.",
+    "es": "No hay entradas coincidentes."
+  },
+  "Seite": {
+    "en": "Page",
+    "es": "Página"
+  },
+  "Kanal": {
+    "en": "Channel",
+    "es": "Canal"
+  },
+  "Admin-Rollen": {
+    "en": "Admin Roles",
+    "es": "Roles de Administrador"
+  },
+  "Betriebsmodus": {
+    "en": "Operational Mode",
+    "es": "Modo de Operación"
+  },
+  "KI-Identität": {
+    "en": "AI Identity",
+    "es": "Identidad de IA"
+  },
+  "Server": {
+    "en": "Server",
+    "es": "Servidor"
+  },
+  "Protokollkanal": {
+    "en": "Log Channel",
+    "es": "Canal de Registro"
+  },
+  "Automatisch verbinden": {
+    "en": "Automatically Connect",
+    "es": "Conectar Automáticamente"
+  },
+  "Mehrere Accounts": {
+    "en": "Multiple Accounts",
+    "es": "Múltiples Cuentas"
+  },
+  "Unbekannt": {
+    "en": "Unknown",
+    "es": "Desconocido"
+  },
+  "Ein": {
+    "en": "On",
+    "es": "Activado"
+  },
+  "Aus": {
+    "en": "Off",
+    "es": "En abierto"
+  },
+  "Keine": {
+    "en": "None",
+    "es": "Ninguno"
+  },
+  "Ohne Angabe": {
+    "en": "Without Specification",
+    "es": "Sin especificar"
+  },
+  "kein aktiver Eintrag": {
+    "en": "No active entry",
+    "es": "No entrada activa"
+  },
+  "Ticket": {
+    "en": "Ticket",
+    "es": "Ticket"
+  },
+  "Ticket öffnen": {
+    "en": "Open Ticket",
+    "es": "Abrir ticket"
+  },
+  "Bearbeitung": {
+    "en": "Processing",
+    "es": "Procesamiento"
+  },
+  "Maximal 250 Einträge mit je 80 Zeichen.": {
+    "en": "Maximum 250 entries with each 80 characters.",
+    "es": "Máximo 250 entradas con un máximo de 80 caracteres."
+  },
+  "Domains bitte ohne https:// und ohne Pfad eingeben.": {
+    "en": "Domains please enter without https:// and without path.",
+    "es": "Por favor, introduzca los dominios sin https:// ni ruta."
+  },
+  "Feste Chatregeln mit passenden Warnungen. Sie gelten auch in der KI-Lernphase. „Pausiert“ stoppt die Prüfung.": {
+    "en": "Fixed chat rules with matching warnings. They also apply during the AI learning phase. ‘Paused’ stops the review.",
+    "es": "Reglas de chat fijas con advertencias correspondientes. También se aplican durante la fase de aprendizaje de la IA. ‘Pausado’ detiene la revisión."
+  },
+  "AutoMod aktivieren": {
+    "en": "Enable AutoMod",
+    "es": "Activar AutoMod"
+  },
+  "Die Teamrollen aus Moderations-Audit → Konfiguration sind automatisch ausgenommen. Ohne Rollenauswahl gilt „Mitglieder moderieren“. Discord-Administratoren sind immer ausgenommen.": {
+    "en": "The team roles from Moderation Audit → Configuration are automatically excluded. Without role selection, ‘Members moderate’ applies. Discord Administrators are always excluded.",
+    "es": "Los roles del equipo de la auditoría de moderación → Configuración están automáticamente excluidos. Sin selección de roles, ‘Los miembros moderan’ se aplica. Los administradores de Discord siempre están excluidos."
+  },
+  "Die KI formuliert einen Hinweis zum Treffer und erwähnt die Person im Kanal. Für dieselbe Person höchstens ein Hinweis pro Kanal in 30 Sekunden.": {
+    "en": "The AI formulates a hint for the hit and mentions the person in the channel. For the same person, only one hint per channel in 30 seconds.",
+    "es": "La IA formula una pista para el hit y menciona a la persona en el canal. Para la misma persona, solo una pista por canal en 30 segundos."
+  },
+  "· Warnung ab": {
+    "en": "· warn at",
+    "es": "· avisar a partir de"
+  },
+  "Domains sperren · inklusive Subdomains": {
+    "en": "Block domains · including subdomains",
+    "es": "Bloquear dominios · incluyendo subdominios"
+  },
+  "Ausnahmen von der Domain-Sperre": {
+    "en": "Exceptions to domain block",
+    "es": "Excepciones al bloqueo de dominio"
+  },
+  "Erlaubte Einladungslinks oder Codes": {
+    "en": "Allowed invite links or codes",
+    "es": "Enlaces de invitación o códigos permitidos"
+  },
+  "Ein Wort oder Ausdruck pro Zeile": {
+    "en": "One word or expression per line",
+    "es": "Una palabra o expresión por línea"
+  },
+  "Wort oder Ausdruck": {
+    "en": "Word or expression",
+    "es": "Palabra o expresión"
+  },
+  "Beispielhinweis": {
+    "en": "Example hint",
+    "es": "Ejemplo de pista"
+  },
+  "Kanal-ID übernehmen": {
+    "en": "Get channel ID",
+    "es": "Obtener ID del canal"
+  },
+  "Kein Kanal": {
+    "en": "No channel",
+    "es": "Ningún canal"
+  },
+  "Kanal auswählen": {
+    "en": "Select channel",
+    "es": "Seleccionar canal"
+  },
+  "Name oder Kanal-ID suchen": {
+    "en": "Search by name or channel ID",
+    "es": "Buscar por nombre o ID del canal"
+  },
+  "Keine Kanäle gefunden.": {
+    "en": "No channels found.",
+    "es": "No se encontraron canales."
+  },
+  "Kanalregeln und Testbereich": {
+    "en": "Channel rules and test area",
+    "es": "Reglas del canal y área de prueba"
+  },
+  "Abweichende Filter für diesen Kanal": {
+    "en": "Different filters for this channel",
+    "es": "Filtros diferentes para este canal"
+  },
+  "Servereinstellung": {
+    "en": "Server setting",
+    "es": "Configuración del servidor"
+  },
+  "Erlaubte Einladungscodes für diesen Kanal (ersetzen die Serverliste)": {
+    "en": "Allowed invitation codes for this channel (replace server list)",
+    "es": "Códigos de invitación permitidos para este canal (reemplazan la lista del servidor)"
+  },
+  "Codes durch Komma trennen": {
+    "en": "Separate codes with commas",
+    "es": "Separar los códigos con comas"
+  },
+  "Nachrichtenfolge simulieren": {
+    "en": "Simulate Follow",
+    "es": "Simular Seguimiento"
+  },
+  "Rolle": {
+    "en": "Role",
+    "es": "Rol"
+  },
+  "Normales Mitglied": {
+    "en": "Normal Member",
+    "es": "Miembro Normal"
+  },
+  "Abstand in Sekunden": {
+    "en": "Distance in Seconds",
+    "es": "Distancia en Segundos"
+  },
+  "Eine Nachricht pro Zeile": {
+    "en": "One Message Per Line",
+    "es": "Un Mensaje por Línea"
+  },
+  "Entwurf testen": {
+    "en": "Test Draft",
+    "es": "Probar Borrador"
+  },
+  "s ·": {
+    "en": "s ·",
+    "es": "s ·"
+  },
+  "Du bist das neugierige Maskottchen von Void. Antworte auf Deutsch, locker und kurz.": {
+    "en": "You are the curious mascot of Void. Answer in German, relaxed and short.",
+    "es": "Eres el alegre personaje de Void. Responde en alemán, relajado y breve."
+  },
+  "Chatkanal": {
+    "en": "Chat Channel",
+    "es": "Canal de Chat"
+  },
+  "Hier antwortet die KI auf Textnachrichten ohne Erwähnung. „Kein Kanal“ schaltet den Chat aus.": {
+    "en": "Here the AI answers text messages without mentioning. ‘No Channel’ disables the chat.",
+    "es": "Aquí la IA responde a los mensajes de texto sin mencionarlos. ‘Sin Canal’ desactiva el chat."
+  },
+  "Name des Charakters": {
+    "en": "Character Name",
+    "es": "Nombre del Personaje"
+  },
+  "Identität und Schreibstil": {
+    "en": "Identity and Writing Style",
+    "es": "Identidad y Estilo de Escritura"
+  },
+  "Chat-Einstellungen speichern": {
+    "en": "Save Chat Settings",
+    "es": "Guardar Configuración de Chat"
+  },
+  "@Mitglied": {
+    "en": "@Member",
+    "es": "@Miembro"
+  },
+  "@Zweitkonto": {
+    "en": "@Second Account",
+    "es": "@Cuenta Secundaria"
+  },
+  "Wiederholter Spam": {
+    "en": "Repeated Spam",
+    "es": "Spam Repetido"
+  },
+  "Spam entfernen": {
+    "en": "Remove Spam",
+    "es": "Eliminar Spam"
+  },
+  "<Fall-ID>": {
+    "en": "<Fall-ID>",
+    "es": "<ID de Caso>"
+  },
+  "<Wert>": {
+    "en": "<Wert>",
+    "es": "<Valor>"
+  },
+  "Öffnet ein Meldeformular für die ausgewählte Nachricht.": {
+    "en": "Opens a reporting form for the selected message.",
+    "es": "Abre un formulario de denuncia para el mensaje seleccionado."
+  },
+  "Alle Discord-Befehle von V-Mod. Öffne einen Eintrag für Parameter und ein Beispiel.": {
+    "en": "All V-Mod Discord commands. Opens an entry for parameters and an example.",
+    "es": "Todos los comandos de Discord de V-Mod. Abre una entrada para parámetros y un ejemplo."
+  },
+  "Befehle durchsuchen": {
+    "en": "Search Commands",
+    "es": "Buscar Comandos"
+  },
+  "Name, Aktion oder Parameter": {
+    "en": "Name, Action or Parameter",
+    "es": "Nombre, Acción o Parámetro"
+  },
+  "Erneut laden": {
+    "en": "Reload",
+    "es": "Recargar"
+  },
+  "Befehle werden geladen …": {
+    "en": "Commands loading …",
+    "es": "Cargando comandos …"
+  },
+  "Keine passenden Befehle gefunden.": {
+    "en": "No matching commands found.",
+    "es": "No se encontraron comandos coincidentes."
+  },
+  "Wähle ein Mitglied oder gib dessen Discord-ID ein. Mit „seite“ blätterst du durch den Verlauf.": {
+    "en": "Select a member or enter their Discord ID. Use 'page' to scroll through the history.",
+    "es": "Selecciona un miembro o introduce su ID de Discord. Utiliza 'página' para desplazarte por el historial."
+  },
+  "Pflicht": {
+    "en": "Required",
+    "es": "Requerido"
+  },
+  "Optional": {
+    "en": "Optional",
+    "es": "Opcional"
+  },
+  "In Discord öffnen": {
+    "en": "Open in Discord",
+    "es": "Abrir en Discord"
+  },
+  "Beispiel": {
+    "en": "Example",
+    "es": "Ejemplo"
+  },
+  "Ändern": {
+    "en": "Change",
+    "es": "Cambiar"
+  },
+  "Name oder Discord-ID suchen": {
+    "en": "Search by Name or Discord ID",
+    "es": "Search by Name or Discord ID"
+  },
+  "Suche läuft …": {
+    "en": "Search in progress...",
+    "es": "Searching..."
+  },
+  "Keine passenden Mitglieder gefunden.": {
+    "en": "No matching members found.",
+    "es": "No matching members found."
+  },
+  "Meldung(en)": {
+    "en": "Reports",
+    "es": "Reports"
+  },
+  "Nachricht": {
+    "en": "Message",
+    "es": "Message"
+  },
+  "[Ohne Text]": {
+    "en": "[No Text]",
+    "es": "[No Text]"
+  },
+  "Original": {
+    "en": "Original",
+    "es": "Original"
+  },
+  "Anhänge": {
+    "en": "Attachments",
+    "es": "Attachments"
+  },
+  "Antwort auf": {
+    "en": "Reply to",
+    "es": "Reply to"
+  },
+  "Meldungen": {
+    "en": "Reports",
+    "es": "Reports"
+  },
+  "Zuständig": {
+    "en": "Assigned",
+    "es": "Assigned"
+  },
+  "Interne Notizen und Belege": {
+    "en": "Internal Notes & Evidence",
+    "es": "Internal Notes & Evidence"
+  },
+  "Maßnahmen und Appeals": {
+    "en": "Actions & Appeals",
+    "es": "Actions & Appeals"
+  },
+  "Entscheidung": {
+    "en": "Decision",
+    "es": "Decision"
+  },
+  "Gespeichert.": {
+    "en": "Saved.",
+    "es": "Saved."
+  },
+  "Server-Audit und Raid-Schutz": {
+    "en": "Server Audit & Raid Protection",
+    "es": "Server Audit & Raid Protection"
+  },
+  "Vergabe und Entzug von Mitgliedsrollen protokollieren": {
+    "en": "Record granting and revoking of member roles",
+    "es": "Registra la concesión y revocación de roles de miembros"
+  },
+  "Bearbeitete und gelöschte Nachrichten aus diesen Kanälen protokollieren": {
+    "en": "Log processed and deleted messages from these channels",
+    "es": "Registra los mensajes procesados y eliminados de estos canales"
+  },
+  "Zielkanäle und sichtbare Textfelder wählst du unter Discord-Protokolle. Für Rollenereignisse braucht V-Mod „Audit-Log anzeigen“.": {
+    "en": "Select target channels and visible text fields under Discord Logs. For role events, V-Mod needs ‘Show Audit Log’",
+    "es": "Selecciona los canales objetivo y los campos de texto visibles bajo Discord Logs. Para eventos de roles, V-Mod necesita ‘Mostrar Registro de Auditoría’"
+  },
+  "Bei gehäuften Beitritten im Mod-Fallkanal alarmieren": {
+    "en": "Alert in the Mod Fall channel for frequent contributions",
+    "es": "Alerta en el canal Mod Fall por contribuciones frecuentes"
+  },
+  "Beitritte ab": {
+    "en": "Start date",
+    "es": "Fecha de inicio"
+  },
+  "Zeitfenster in Sekunden": {
+    "en": "Time window in seconds",
+    "es": "Ventana de tiempo en segundos"
+  },
+  "Textkanäle für Slowmode oder Schreibsperre": {
+    "en": "Text channels for Slowmode or Chat Lock",
+    "es": "Canales de texto para Slowmode o Bloqueo de Chat"
+  },
+  "Für Beitrittsalarme im Discord Developer Portal den Server Members Intent einschalten. Nach dem Aktivieren den Bot neu verbinden.": {
+    "en": "For membership alarms in the Discord Developer Portal, enable the Server Members Intent. After enabling, reconnect the bot.",
+    "es": "Para alarmas de membresía en el Discord Developer Portal, habilita la intención Server Members. Después de habilitarla, vuelve a conectar el bot."
+  },
+  "Eine protokollierte Maßnahme anhand ihrer Fall-ID öffnen": {
+    "en": "Open a logged action by its case ID",
+    "es": "Abrir una acción registrada por su ID de caso"
+  },
+  "Fall-ID aus der Bestätigung oder dem Dashboard": {
+    "en": "Case ID from the confirmation or dashboard",
+    "es": "ID de caso del cuadro de confirmación o del panel"
+  },
+  "Alle protokollierten Moderationsmaßnahmen eines Accounts anzeigen": {
+    "en": "Display all logged moderation actions for an account",
+    "es": "Mostrar todas las acciones de moderación registradas para una cuenta"
+  },
+  "Servermitglied auswählen": {
+    "en": "Select server member",
+    "es": "Seleccionar miembro del servidor"
+  },
+  "Alternativ: Discord-ID des Accounts": {
+    "en": "Alternatively: Account Discord ID",
+    "es": "Alternativamente: ID de Discord de la cuenta"
+  },
+  "Seite im Verlauf (je zehn Einträge)": {
+    "en": "Page in the history (every ten entries)",
+    "es": "Página en el historial (cada diez entradas)"
+  },
+  "Timeout für den gesamten Alt-Pool setzen": {
+    "en": "Time out all linked accounts",
+    "es": "Aplicar aislamiento temporal a todas las cuentas vinculadas"
+  },
+  "Discord-Account": {
+    "en": "Discord Account",
+    "es": "Cuenta de Discord"
+  },
+  "Zum Beispiel 30m, 6h oder 1d (maximal 28d)": {
+    "en": "For example, 30m, 6h or 1d (max 28d)",
+    "es": "Por ejemplo, 30m, 6h o 1d (máx 28d)"
+  },
+  "Grund für die Maßnahme": {
+    "en": "Reason for the action",
+    "es": "Motivo de la acción"
+  },
+  "Optional: zugehörige Melde-ID (M-…)": {
+    "en": "Optional: associated report ID (M…)",
+    "es": "Opcional: ID de informe asociado (M…)"
+  },
+  "Per Direktnachricht informieren? Standard: nein": {
+    "en": "Inform via direct message? Default: no",
+    "es": "¿Informar a través de mensaje directo? Predeterminado: no"
+  },
+  "Timeout für den gesamten Alt-Pool aufheben": {
+    "en": "Lift the timeout for all linked accounts",
+    "es": "Retirar el aislamiento de todas las cuentas vinculadas"
+  },
+  "Alle Konten im Alt-Pool bannen": {
+    "en": "Ban all linked accounts",
+    "es": "Banear todas las cuentas vinculadas"
+  },
+  "Alle Konten im Alt-Pool entbannen": {
+    "en": "Unban all linked accounts",
+    "es": "Retirar el baneo de todas las cuentas vinculadas"
+  },
+  "Discord-ID des gebannten Accounts": {
+    "en": "Account Discord ID banned",
+    "es": "ID de Discord de la cuenta prohibida"
+  },
+  "Ein Mitglied kicken": {
+    "en": "Kick Member",
+    "es": "Expulsar Miembro"
+  },
+  "Eine Verwarnung protokollieren": {
+    "en": "Log Warning",
+    "es": "Registrar Advertencia"
+  },
+  "Verknüpfte Accounts privat anzeigen": {
+    "en": "View linked accounts privately",
+    "es": "Ver las cuentas vinculadas en privado"
+  },
+  "Zwei Accounts und ihre Pools verknüpfen": {
+    "en": "Link two accounts and merge their groups",
+    "es": "Vincular dos cuentas y unir sus grupos"
+  },
+  "Zweiter Discord-Account": {
+    "en": "Second Discord Account",
+    "es": "Segunda Cuenta de Discord"
+  },
+  "Einen Account aus seinem Pool lösen": {
+    "en": "Remove one account from its group",
+    "es": "Desvincular una cuenta de su grupo"
+  },
+  "Nachrichten im aktuellen Kanal nach Vorschau entfernen": {
+    "en": "Preview and delete messages in this channel",
+    "es": "Revisar y eliminar mensajes de este canal"
+  },
+  "Maximal zu löschende Nachrichten": {
+    "en": "Maximum Messages to Delete",
+    "es": "Máximo Mensajes a Eliminar"
+  },
+  "Grund für das Audit": {
+    "en": "Audit Reason",
+    "es": "Razón del Auditoría"
+  },
+  "Nur Nachrichten dieses Accounts": {
+    "en": "Messages of This Account Only",
+    "es": "Mensajes Solo de Esta Cuenta"
+  },
+  "Zeitraum in Stunden (Standard 24)": {
+    "en": "Time Period in Hours (Default 24)",
+    "es": "Período de Tiempo en Horas (Predeterminado 24)"
+  },
+  "V-Mod, seine Funktionen und den Entwickler kennenlernen": {
+    "en": "V-Mod, Its Functions and the Developer",
+    "es": "V-Mod, Sus Funciones y el Desarrollador"
+  },
+  "Emoji-Spam": {
+    "en": "Emoji Spam",
+    "es": "Spam de Emojis"
+  },
+  "Emojis pro Nachricht": {
+    "en": "Emojis per Message",
+    "es": "Emojis por Mensaje"
+  },
+  "Bitte schick nicht so viele Emojis auf einmal.": {
+    "en": "Please don't send so many emojis at once.",
+    "es": "Por favor, no envíes tantos emojis a la vez."
+  },
+  "Ping-Spam": {
+    "en": "Ping Spam",
+    "es": "Spam de Pings"
+  },
+  "Erwähnungen in 10 Sekunden": {
+    "en": "Mentions in 10 seconds",
+    "es": "Menciones en 10 segundos"
+  },
+  "Bitte ping Mitglieder und Rollen nicht so oft hintereinander an.": {
+    "en": "Please don't ping members and roles so frequently in a row.",
+    "es": "Por favor, no pings de miembros y roles con tanta frecuencia."
+  },
+  "Wiederholungen": {
+    "en": "Repeats",
+    "es": "Repeticiones"
+  },
+  "Gleiche Nachrichten in 15 Sekunden": {
+    "en": "Same messages in 15 seconds",
+    "es": "Mismos mensajes en 15 segundos"
+  },
+  "Bitte poste dieselbe Nachricht nicht mehrmals hintereinander.": {
+    "en": "Please don't post the same message repeatedly in a row.",
+    "es": "Por favor, no publiques el mismo mensaje repetidamente."
+  },
+  "Nachrichtenflut": {
+    "en": "Flood of messages",
+    "es": "Inundación de mensajes"
+  },
+  "Nachrichten in 10 Sekunden": {
+    "en": "Messages in 10 seconds",
+    "es": "Mensajes en 10 segundos"
+  },
+  "Bitte lass etwas Zeit zwischen deinen Nachrichten.": {
+    "en": "Please allow some time between your messages.",
+    "es": "Por favor, permite un tiempo entre tus mensajes."
+  },
+  "Massenmentions": {
+    "en": "Mass mentions",
+    "es": "Menciones masivas"
+  },
+  "Bitte verwende @everyone und @here nur für wichtige Serverankündigungen.": {
+    "en": "Please use @everyone and @here only for important server announcements.",
+    "es": "Por favor, utilice @everyone y @here solo para anuncios importantes del servidor."
+  },
+  "Discord-Einladungen": {
+    "en": "Discord invitations",
+    "es": "Invitaciones de Discord"
+  },
+  "Bitte teile hier keine Discord-Einladungen.": {
+    "en": "Please don't share Discord invitations here.",
+    "es": "Por favor, no compartas invitaciones de Discord aquí."
+  },
+  "Gesperrte Domains": {
+    "en": "Blocked domains",
+    "es": "Dominios bloqueados"
+  },
+  "Bitte teile keine Links zu dieser Website.": {
+    "en": "Please don't share links to this website.",
+    "es": "Por favor, no compartas enlaces a este sitio web."
+  },
+  "Capslock": {
+    "en": "Capslock",
+    "es": "Bloqueo de mayúsculas"
+  },
+  "Prozent Großbuchstaben (ab 15 Buchstaben)": {
+    "en": "Excessive capitalization (over 15 characters)",
+    "es": "Excesiva capitalización (más de 15 caracteres)"
+  },
+  "Bitte schreib längere Nachrichten nicht komplett in Großbuchstaben.": {
+    "en": "Please do not write long messages in all caps.",
+    "es": "Por favor, no escribas mensajes largos en mayúsculas."
+  },
+  "Spoiler-Spam": {
+    "en": "Spoiler Spam",
+    "es": "Spam de spoilers"
+  },
+  "Spoiler-Blöcke pro Nachricht": {
+    "en": "Spoiler Blocks per Message",
+    "es": "Bloques de spoilers por mensaje"
+  },
+  "Bitte fasse deine Spoiler in weniger Blöcken zusammen.": {
+    "en": "Please summarize your spoilers into fewer blocks.",
+    "es": "Por favor, resume tus spoilers en menos bloques."
+  },
+  "Blockierte Wörter": {
+    "en": "Blocked Words",
+    "es": "Palabras bloqueadas"
+  },
+  "Bitte lass diesen Ausdruck hier im Chat weg.": {
+    "en": "Please remove this expression from the chat.",
+    "es": "Por favor, elimina esta expresión del chat."
+  },
+  "Mitgliedsrollen geändert": {
+    "en": "Member Roles Changed",
+    "es": "Roles de miembro cambiados"
+  },
+  "Nachricht bearbeitet": {
+    "en": "Message Edited",
+    "es": "Mensaje editado"
+  },
+  "Nachricht entfernt": {
+    "en": "Message Removed",
+    "es": "Mensaje eliminado"
+  },
+  "Raid-Schutz": {
+    "en": "Raid Protection",
+    "es": "Protección contra raids"
+  },
+  "Nachrichten aufgeräumt": {
+    "en": "Messages Cleaned Up",
+    "es": "Mensajes ordenados"
+  },
+  "Bann": {
+    "en": "Ban",
+    "es": "Ban"
+  },
+  "Entbannung": {
+    "en": "Unban",
+    "es": "Desban"
+  },
+  "Timeout aufgehoben": {
+    "en": "Timeout lifted",
+    "es": "Aislamiento retirado"
+  },
+  "Kick": {
+    "en": "Kick",
+    "es": "Expulsar"
+  },
+  "Verwarnung": {
+    "en": "Warning",
+    "es": "Advertencia"
+  },
+  "Nachricht gelöscht": {
+    "en": "Message Deleted",
+    "es": "Mensaje Eliminado"
+  },
+  "Alter Text": {
+    "en": "Old Text",
+    "es": "Texto Antiguo"
+  },
+  "Neuer Text": {
+    "en": "New Text",
+    "es": "Texto Nuevo"
+  },
+  "Quellkanal": {
+    "en": "Source Channel",
+    "es": "Canal de Origen"
+  },
+  "Fall-ID": {
+    "en": "Case ID",
+    "es": "ID del Caso"
+  },
+  "User": {
+    "en": "User",
+    "es": "Usuario"
+  },
+  "ID": {
+    "en": "ID",
+    "es": "ID"
+  },
+  "Grund": {
+    "en": "Reason",
+    "es": "Motivo"
+  },
+  "Moderator": {
+    "en": "Moderator",
+    "es": "Moderador"
+  },
+  "Ablauf": {
+    "en": "Expiration",
+    "es": "Vencimiento"
+  },
+  "Zeitpunkt": {
+    "en": "Timestamp",
+    "es": "Marca de Tiempo"
+  },
+  "Quelle": {
+    "en": "Source",
+    "es": "Fuente"
+  },
+  "Ausschließen": {
+    "en": "Exclude",
+    "es": "Excluir"
+  },
+  "Meldeakte": {
+    "en": "Case File",
+    "es": "Caso"
+  },
+  "Aktuell im Pool": {
+    "en": "Current group members",
+    "es": "Miembros actuales del grupo"
+  },
+  "Tageslimit:": {
+    "en": "Daily Limit:",
+    "es": "Límite Diario:"
+  },
+  "offene Fälle": {
+    "en": "Open Cases",
+    "es": "Casos Abiertos"
+  },
+  "Fall von": {
+    "en": "Case of",
+    "es": "Caso de"
+  },
+  "öffnen": {
+    "en": "Open",
+    "es": "Abrir"
+  },
+  "von": {
+    "en": "from",
+    "es": "de"
+  },
+  "übernehmen": {
+    "en": "take over",
+    "es": "tomar"
+  },
+  "prüfen": {
+    "en": "review",
+    "es": "revisar"
+  },
+  "Automatik für": {
+    "en": "Automation for",
+    "es": "Automatización para"
+  },
+  "bearbeiten": {
+    "en": "process",
+    "es": "procesar"
+  },
+  "ausgeschlossen": {
+    "en": "excluded",
+    "es": "excluido"
+  },
+  "durchsuchen": {
+    "en": "search",
+    "es": "buscar"
+  },
+  "Noch": {
+    "en": "Still",
+    "es": "Aún"
+  },
+  "aktiv": {
+    "en": "active",
+    "es": "activo"
+  },
+  "Nachrichtenmenü → Apps →": {
+    "en": "Messages Menu → Apps →",
+    "es": "Menú de Mensajes → Aplicaciones →"
+  },
+  "Anfrage fehlgeschlagen.": {
+    "en": "Request failed.",
+    "es": "Solicitud fallida."
+  },
+  "Dashboard nicht erreichbar.": {
+    "en": "Dashboard unreachable.",
+    "es": "Panel inaccesible."
+  },
+  "Ausschlüsse": {
+    "en": "Exclusions.",
+    "es": "Exclusiones."
+  },
+  "Aktiviert": {
+    "en": "Enabled.",
+    "es": "Habilitado."
+  },
+  "Prüfzeit": {
+    "en": "Review period.",
+    "es": "Período de revisión."
+  },
+  "wartend": {
+    "en": "pending.",
+    "es": "pendiente."
+  },
+  "Prüfungen": {
+    "en": "Reviews.",
+    "es": "Revisiones."
+  },
+  "Fall": {
+    "en": "Case.",
+    "es": "Caso."
+  },
+  "Stichprobenanteil": {
+    "en": "Sample proportion.",
+    "es": "Proporción de muestra."
+  },
+  "Mindest-KI-Einschätzung": {
+    "en": "Minimum AI assessment.",
+    "es": "Evaluación mínima de IA."
+  },
+  "Keine.": {
+    "en": "None.",
+    "es": "Ninguno."
+  },
+  "Nachricht melden": {
+    "en": "Report message.",
+    "es": "Reportar mensaje."
+  },
+  "Die Lernbasis der übrigen Regeln startet neu.": {
+    "en": "The review history used to qualify the other rules will be reset.",
+    "es": "Se reiniciará la base de evaluación de las demás reglas."
+  },
+  "Alt-Pool ·": {
+    "en": "Linked accounts ·",
+    "es": "Cuentas vinculadas ·"
+  },
+  "Accounts": {
+    "en": "Accounts",
+    "es": "Cuentas"
+  },
+  "· Appeal": {
+    "en": "· Appeal",
+    "es": "· Apelación"
+  },
+  "Min.": {
+    "en": "min.",
+    "es": "min."
+  }
+}
