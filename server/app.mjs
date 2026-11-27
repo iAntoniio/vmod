@@ -1,3 +1,4 @@
+import {installedVersion,installId} from '../shared/updates.mjs';
 import {registeredCommands} from './commands.mjs';
 import {getReport} from './reports.mjs';
 import {security,securitySchema} from './server-audit.mjs';
@@ -12,7 +13,7 @@ import { z } from 'zod';
 import { join } from 'node:path';
 import { configSchema, migrateLocalConfig, aiVersion, policyVersion } from './config.mjs';
 
-export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown}){
+export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown,updates}){
   const app=express();const session=randomBytes(32).toString('hex');
   const hosts=new Set([`127.0.0.1:${port}`,`localhost:${port}`]);
   app.disable('x-powered-by');
@@ -31,7 +32,7 @@ export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown}){
   app.use(express.json({limit:'8mb'}));
   app.get('/api/session',(_req,res)=>res.json({token:session}));
   app.get('/api/commands',(_req,res)=>res.json(registeredCommands));
-  app.get('/api/health',(_req,res)=>res.json({ok:true,app:'void-guard',version:'0.1.0'}));
+  app.get('/api/health',(_req,res)=>res.json({ok:true,app:'void-guard',version:installedVersion,installation:installId(root)}));
   app.post('/api/shutdown',(_req,res)=>{if(!onShutdown)return res.status(409).json({error:'Beenden ist in dieser Instanz nicht verfügbar.'});res.json({ok:true});setTimeout(onShutdown,50).unref();});
   app.get('/api/mod-audit', (req,res)=>{
     const guild=store.config().guildId;
@@ -165,7 +166,7 @@ export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown}){
     }
     res.json({groups:[...groups.values()]});
   });
-  app.get('/api/state',(_req,res)=>res.json({config:store.config(),bot:bot.status(),secrets:secrets.status(),ai:{ready:ai.ready(),lastError:ai.lastError},stats:store.stats(),learning:store.learning(),latest:store.listCases({limit:5}).items,logs:store.logs().slice(0,8)}));
+  app.get('/api/state',(_req,res)=>res.json({updates:updates?.status()||{installed:installedVersion,available:false},config:store.config(),bot:bot.status(),secrets:secrets.status(),ai:{ready:ai.ready(),lastError:ai.lastError},stats:store.stats(),learning:store.learning(),latest:store.listCases({limit:5}).items,logs:store.logs().slice(0,8)}));
   app.post('/api/automod/simulate',(req,res)=>res.json(simulate(store,bot.client?.guilds.cache.get(store.config().guildId),req.body)));
   app.post('/api/rules/draft',async(req,res)=>{
     res.json({rules:await draftRules(ai,store.config(),req.body.text)});

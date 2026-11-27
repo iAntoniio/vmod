@@ -61,3 +61,6 @@ body {background:var(--bg); min-width:320px}
 
 .language-picker {display:flex;align-items:center;gap:.5rem;margin:.8rem 0 0;padding:.65rem .45rem;border-top:1px solid var(--stroke);font-size:.84rem;color:var(--muted)}
 .language-picker select {margin-left:auto;width:auto;max-width:55%;background:var(--panel);color:inherit;border:1px solid var(--stroke);border-radius:6px;padding:.35rem}
+.update-banner {display:flex;align-items:center;gap:.7rem;padding:.85rem clamp(16px,3vw,44px);background:#282137;color:#e8ddff;font-size:.9rem}
+.update-banner svg {flex-shrink:0}
+.update-banner strong {margin-right:.5rem}

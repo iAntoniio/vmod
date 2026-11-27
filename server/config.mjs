@@ -28,6 +28,7 @@ export const configSchema = z.object({
   sampleRate: z.number().min(0).max(1),
   dailyRequestLimit: z.number().int().min(10).max(100000),
   retentionDays: z.number().int().min(1).max(90),
+  discordUpdateNotices: z.boolean().default(true),
   autoConnect: z.boolean(),
   excludedChannels: z.array(snowflake).max(200),
   excludedRoles: z.array(snowflake).max(200),
@@ -41,7 +42,7 @@ export const defaults = {
   guildId: '', logChannelId: '', mode: 'shadow', provider: 'ollama', model: 'gemma3:4b',
   ollamaUrl: 'http://127.0.0.1:11434', scanImages: true, scanEdits: true, contextCount: 6,
   confidenceThreshold: 0.95, timeoutMinutes: 5, sampleRate: 0.05, dailyRequestLimit: 1500,
-  retentionDays: 14, autoConnect: false,
+  discordUpdateNotices:true, retentionDays: 14, autoConnect: false,
   excludedChannels: [], excludedRoles: [], excludedUsers: [],
   rules: [
     { id: 'respect', name: 'Respektvoller Umgang', description: 'Keine gezielten persönlichen Beleidigungen, anhaltende Belästigung oder ernsthaften Drohungen. Einvernehmliches Necken und harmlose Umgangssprache allein sind kein Verstoß. Bei fehlendem Kontext zur Prüfung vorlegen.', enabled: true, automatic: false, action: 'warn' },

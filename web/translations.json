@@ -2506,5 +2506,21 @@
   "Min.": {
     "en": "min.",
     "es": "min."
+  },
+  "Update verfügbar": {
+    "en": "Update available",
+    "es": "Actualización disponible"
+  },
+  "Zum Aktualisieren Update-VMod.cmd starten.": {
+    "en": "Run Update-VMod.cmd to update.",
+    "es": "Ejecuta Update-VMod.cmd para actualizar."
+  },
+  "Update-Hinweis in Discord": {
+    "en": "Discord update notifications",
+    "es": "Avisos de actualización en Discord"
+  },
+  "Höchstens einmal in 24 Stunden im Moderationsprotokoll. Das Dashboard zeigt verfügbare Updates immer an.": {
+    "en": "At most once every 24 hours in the moderation log channel. Available updates are always shown in the dashboard.",
+    "es": "Como máximo una vez cada 24 horas en el canal de moderación. El panel siempre muestra las actualizaciones disponibles."
   }
 }

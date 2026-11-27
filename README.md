@@ -65,7 +65,13 @@ For an appeal, use `/modfall user:@member`. If the member has left or been banne
 
 Close the bot with **Stop-VMod.cmd** or press **Ctrl+C** in its program window. Closing the dashboard tab leaves the process running. Sleep or shutdown interrupts moderation. After testing the connection, automatic connection on startup can be enabled in settings.
 
-To update from a ZIP, stop the bot and privately back up the entire `data/` folder. Extract the new release separately, copy your previous data folder into it, and start under the same Windows account. This preserves your configuration and case history while rebuilding the dashboard.
+Double-click **Update-VMod.cmd** in your installation folder. It checks the version on the **main** branch of **iAntoniio/vmod**, downloads the source at the exact checked commit, verifies each file and builds the dashboard before replacing the application. An instance that was running is restarted. The updater keeps your local data and credentials. Local changes inside the application's source directories are replaced by the published version.
+
+The dashboard checks for updates on startup and every six hours. By default, the selected moderation log channel also receives at most one update reminder per 24 hours per server. Turn off **Discord update notifications** in **Settings** and save to keep only the dashboard alert.
+
+**For maintainers:** For each public update, increase the stable version in both package files (for example, run `npm version patch --no-git-tag-version`), then push the full source to `main`. Installations compare semantic versions. Version 0.2.0 is the first version with the updater.
+
+**First installation of the updater or manual recovery:** To update from a ZIP, stop the bot and privately back up the entire `data/` folder. Extract the new release separately, copy your previous data folder into it, and start under the same Windows account. This preserves your configuration and case history while rebuilding the dashboard.
 
 - `data/void.sqlite` stores settings and moderation records. Back up the entire folder while the bot is stopped.
 - `data/secrets.json` stores credentials. On Windows, DPAPI ties them to your Windows account. A move to another computer may require entering the bot token again.
