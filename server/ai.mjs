@@ -3,6 +3,7 @@ import { calibrationExamples } from './calibration.mjs';
 import { createHash } from 'node:crypto';
 import { validateVerdict, aiVersion } from './config.mjs';
 import { chooseExamples, excluded } from './policy.mjs';
+import { isExpressiveText, isSpeculativeTone, hasExplicitStyleRule, smoothExpressive } from './heuristics.mjs';
 
 const jsonSchema={ type:'object', properties:{ verdict:{type:'string',enum:['allow','review','violation']}, ruleId:{type:'string'}, confidence:{type:'number'}, reason:{type:'string'} }, required:['verdict','ruleId','confidence','reason'], additionalProperties:false };
 const imageTypes=new Set(['image/png','image/jpeg','image/webp']);
@@ -115,12 +116,10 @@ export class AI {
         if(isolated)throw new Error('KI-Begründung enthält ein unbelegtes Zitat. Keine automatische Maßnahme.');
         return await this.analyze(message,c,{test,isolated:true,verifyTone,verifyEvidence});
       }
-      const expressiveText=/(?:ha){2,}|(?:he){2,}|([\p{L}])\1{2,}/iu.test(message.content||'');
-      const speculativeTone=(verdict.verdict==='review' || /könnte|könnten|möglicherweise|poten[tz]iell|interpretiert|gedeutet|denkbar/iu.test(verdict.reason))
-        && /respekt|provok|beleidig|anstößig|abwert|spott|unangemessen|negativ|kränkend/iu.test(verdict.reason);
+      const expressiveText=isExpressiveText(message.content);
+      const speculativeTone=isSpeculativeTone(verdict);
       if(verdict.verdict!=='allow' && (expressiveText||speculativeTone) && !verifyTone && (!isolated||speculativeTone) && !message.attachments?.length && !media.images.length && media.complete) {
-        const explicitStyleRule=rules.some(rule=>/großschreib|grossschreib|capslock|caps.?spam|dauerlachen|lachspam|buchstabenwiederholung|schreibstil|gedehnte (?:wörter|buchstaben)/iu.test(rule.name+' '+rule.description));
-        const plain=explicitStyleRule || speculativeTone ? message.content : message.content.replace(/\ba?(?:ha){2,}h?\b/giu,'haha').replace(/([\p{L}])\1{2,}/giu,'$1');
+        const plain=hasExplicitStyleRule(rules)||speculativeTone?message.content:smoothExpressive(message.content);
         const check=await this.analyze({...message,content:plain},c,{test,isolated,verifyTone:true,verifyEvidence:speculativeTone});
         if(check.verdict==='allow')return {...check,reason:'Kein konkreter Regelverstoß in der Nachricht erkennbar.'};
         if(speculativeTone)verdict.reason=check.reason;

@@ -13,12 +13,12 @@ export function channelValue(ch,kind){
   return entry.deny.has(P.SendMessages)?-1:entry.allow.has(P.SendMessages)?1:0;
 }
 async function apply(ch,kind,value){
-  if(kind==='slow')await ch.setRateLimitPerUser(value,'VoidGuard · Raid-Schutz');
+  if(kind==='slow')await ch.setRateLimitPerUser(value,'V-Mod · Raid-Schutz');
   else if(value===2){
     const entry=ch.permissionOverwrites.cache.get(ch.guild.id);
-    if(entry&&entry.allow.bitfield===0n&&entry.deny.bitfield===P.SendMessages)await entry.delete('VoidGuard · Raid-Schutz abgelaufen');
-    else if(entry)await ch.permissionOverwrites.edit(ch.guild.id,{SendMessages:null},{reason:'VoidGuard · Raid-Schutz abgelaufen'});
-  }else await ch.permissionOverwrites.edit(ch.guild.id,{SendMessages:value===0?null:value===1},{reason:'VoidGuard · Raid-Schutz'});
+    if(entry&&entry.allow.bitfield===0n&&entry.deny.bitfield===P.SendMessages)await entry.delete('V-Mod · Raid-Schutz abgelaufen');
+    else if(entry)await ch.permissionOverwrites.edit(ch.guild.id,{SendMessages:null},{reason:'V-Mod · Raid-Schutz abgelaufen'});
+  }else await ch.permissionOverwrites.edit(ch.guild.id,{SendMessages:value===0?null:value===1},{reason:'V-Mod · Raid-Schutz'});
 }
 async function fresh(guild,id){
   const ch=await guild.channels.fetch(id,{force:true});

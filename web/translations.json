@@ -2522,5 +2522,77 @@
   "Höchstens einmal in 24 Stunden im Moderationsprotokoll. Das Dashboard zeigt verfügbare Updates immer an.": {
     "en": "At most once every 24 hours in the moderation log channel. Available updates are always shown in the dashboard.",
     "es": "Como máximo una vez cada 24 horas en el canal de moderación. El panel siempre muestra las actualizaciones disponibles."
+  },
+  "Befehle": {
+    "en": "Commands",
+    "es": "Comandos"
+  },
+  "Alles geprüft. Nichts wartet auf dich.": {
+    "en": "All reviewed. Nothing is waiting for you.",
+    "es": "Todo revisado. Nada te está esperando."
+  },
+  "Heute": {
+    "en": "Today",
+    "es": "Hoy"
+  },
+  "Schnellzugriff": {
+    "en": "Quick access",
+    "es": "Acceso rápido"
+  },
+  "Automatische KI-Maßnahmen": {
+    "en": "Automatic AI actions",
+    "es": "Medidas automáticas de la IA"
+  },
+  "Discord verbinden und Protokollkanal auswählen": {
+    "en": "Connect Discord and select a log channel",
+    "es": "Conectar Discord y elegir el canal de registros"
+  },
+  "Lokale KI testen": {
+    "en": "Test local AI",
+    "es": "Probar la IA local"
+  },
+  "Mod-Fälle bewerten": {
+    "en": "Review moderation cases",
+    "es": "Revisar casos de moderación"
+  },
+  "Automatische Regel im Regelwerk freigeben": {
+    "en": "Enable an automatic rule",
+    "es": "Habilitar una regla automática"
+  },
+  "Pausiert. Über den Hinweis oben kannst du die Lernphase fortsetzen.": {
+    "en": "Paused. Use the banner above to resume learning mode.",
+    "es": "En pausa. Puedes reanudar el aprendizaje desde el aviso superior."
+  },
+  "Aktiv. Freigegebene Regeln können ihre Maßnahmen ausführen.": {
+    "en": "Active. Approved rules can take action.",
+    "es": "Activo. Las reglas aprobadas pueden aplicar medidas."
+  },
+  "Zur Lernphase wechseln": {
+    "en": "Switch to learning mode",
+    "es": "Cambiar al modo de aprendizaje"
+  },
+  "Lernphase aktiv. Die KI sammelt Fälle zur Prüfung.": {
+    "en": "Learning mode is active. AI findings are queued for review.",
+    "es": "Aprendizaje activo. La IA reúne casos para su revisión."
+  },
+  "Je Regel: 20 geprüfte Treffer, mindestens 95 % bestätigt und keine übersehenen Verstöße.": {
+    "en": "Each rule requires 20 reviewed findings, at least 95% confirmed and no missed violations.",
+    "es": "Cada regla requiere 20 detecciones revisadas, al menos un 95 % confirmado y ninguna infracción omitida."
+  },
+  "Not-Aus aktiv": {
+    "en": "Emergency stop active",
+    "es": "Parada de emergencia activa"
+  },
+  "KI-Prüfung und AutoMod sind pausiert. Beim Fortsetzen prüft die KI wieder im Lernmodus.": {
+    "en": "AI review and AutoMod are paused. Resuming returns AI review to learning mode.",
+    "es": "La revisión de IA y AutoMod están en pausa. Al reanudar, la IA vuelve al modo de aprendizaje."
+  },
+  "Deine aktivierten AutoMod-Filter greifen dann wieder ein.": {
+    "en": "Your enabled AutoMod filters will also resume enforcement.",
+    "es": "Los filtros activos de AutoMod volverán a intervenir."
+  },
+  "Lernphase fortsetzen": {
+    "en": "Resume learning mode",
+    "es": "Reanudar el aprendizaje"
   }
 }

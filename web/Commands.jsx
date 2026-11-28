@@ -40,7 +40,7 @@ export default function Commands() {
       .some(value => value.toLowerCase().includes(needle))
   );
   return <>
-    <div className="page-heading"><div><h1>{uiText("Commands")}</h1><p>{uiText("Alle Discord-Befehle von V-Mod. Öffne einen Eintrag für Parameter und ein Beispiel.")}</p></div></div>
+    <div className="page-heading"><div><h1>{uiText("Befehle")}</h1><p>{uiText("Alle Discord-Befehle von V-Mod. Öffne einen Eintrag für Parameter und ein Beispiel.")}</p></div></div>
     <section className="panel command-list">
       <label className="field"><span>{uiText("Befehle durchsuchen")}</span><input type="search" placeholder={uiText("Name, Aktion oder Parameter")} value={query} onChange={e => setQuery(e.target.value)}/></label>
       {error ? <p role="alert">{error} <button className="btn" onClick={() => setAttempt(a => a + 1)}>{uiText("Erneut laden")}</button></p> : !commands ? <p role="status">{uiText("Befehle werden geladen …")}</p> : !entries.length ? <p role="status">{uiText("Keine passenden Befehle gefunden.")}</p> : entries.map(({command, title, description}) =>

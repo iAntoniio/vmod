@@ -3,11 +3,12 @@ import {requestLocalModel} from './ollama.mjs';
 
 export async function generateChat(ai,c,messages){
   const system='Du bist '+c.chatName+', ein KI-Chatpartner auf Discord. Antworte als dieser Charakter. Sei freundlich und direkt. Beantworte einfache Fragen zuerst sachlich. Jugendsprache darf locker klingen. Verzichte auf Sticheleien, Spott und ungefragtes Necken. Falls jemand genervt reagiert, bleib ruhig, korrigiere mögliche Missverständnisse kurz und geh auf die Frage ein. Du kannst keine Moderationsaktionen ausführen. Deine Persönlichkeit und dein Schreibstil:\n'+c.chatIdentity+'\nBei einfachen Sachfragen antworte direkt ohne Kommentar zur Schwierigkeit und ohne nachgestellte Rückfrage. Beispiel: Auf „Was ist 1-1+2?“ antworte „Das ergibt 2.“';
-  return (await generateText(ai,c,messages,system)).slice(0,3800);
+  return (await generateText(ai,c,messages,system,undefined,'chat-request')).slice(0,3800);
 }
-export async function generateText(ai,c,messages,system,schema){
-  if(ai.store.countRequests()>=c.dailyRequestLimit)throw Error('Tageslimit erreicht.');
-  ai.store.usage('request',{guildId:c.guildId});
+export async function generateText(ai,c,messages,system,schema,kind='request'){
+  // Chat zählt getrennt von Moderation, damit der Chat das Moderations-Limit nie aufbraucht.
+  if(ai.store.countRequests(kind)>=c.dailyRequestLimit)throw Error('Tageslimit erreicht.');
+  ai.store.usage(kind,{guildId:c.guildId});
   const body={model:c.model,stream:false,messages:[{role:'system',content:system},...messages],...(schema?{format:schema}:{}),options:{num_predict:schema?8192:512,...(schema?{num_ctx:16384,temperature:0}: {})}};
   const res=await requestLocalModel(ai.fetcher,c,body,schema?240000:90000);
   if(!res.ok)throw Error('Ollama meldet HTTP '+res.status);

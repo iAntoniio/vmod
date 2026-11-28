@@ -67,7 +67,7 @@ export class Store {
   usage(kind, data={}) {
     this.db.prepare('INSERT INTO usage(guild_id,day,created_at,kind,input,output,latency) VALUES(?,?,?,?,?,?,?)').run(data.guildId ?? this.config().guildId,berlinDay(),new Date().toISOString(),kind,data.input||0,data.output||0,data.latency||0);
   }
-  countRequests() { return this.db.prepare("SELECT COUNT(*) n FROM usage WHERE day=? AND kind='request'").get(berlinDay()).n; }
+  countRequests(kind='request') { return this.db.prepare("SELECT COUNT(*) n FROM usage WHERE day=? AND kind=?").get(berlinDay(),kind).n; }
   addCase(c) {
     const item = { id:randomUUID(), createdAt:new Date().toISOString(), feedback:null, actions:[], ...c };
     const result=this.db.prepare('INSERT OR IGNORE INTO cases VALUES(?,?,?,?,?,?,?,?,?)').run(item.id,item.guildId,item.createdAt,item.messageId||null,item.revision||null,item.policy,item.verdict,null,JSON.stringify(item));

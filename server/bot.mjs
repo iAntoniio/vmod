@@ -261,7 +261,7 @@ export class Bot {
     const record={type:action,status:'pending',at:new Date().toISOString()};item.actions.push(record);this.store.updateCase(item);
     this.actionTimes=this.actionTimes.filter(t=>Date.now()-t<60000);this.actionTimes.push(Date.now());
     try {
-      const reason=`Void Guard: ${item.ruleName} · Fall ${item.id}`;
+      const reason=`V-Mod: ${item.ruleName} · Fall ${item.id}`;
       if(action==='delete'){if(!m.deletable)throw new Error('Berechtigung Nachrichten verwalten fehlt.');await m.delete();}
       else if(action==='warn')await member.send(notice(`Hinweis von ${guild.name}: Deine Nachricht wurde wegen „${item.ruleName}“ beanstandet.\n${short(item.reason,700)}\nBei einem Fehler melde dich beim Mod-Team.\nFall: ${item.id}`));
       else if(action==='timeout'){
@@ -283,5 +283,5 @@ export class Bot {
     this.store.updateCase(item);await this.refreshLog(item);
     if(guild.id)await recordAudit(this.store,guild,{action,user:item.authorId,alts:pool(this.store.db,guild.id,item.authorId).slice(1),reason:item.reason,moderator:this.client?.user?.id,until:action==='timeout'?Date.parse(record.at)+c.timeoutMinutes*60000:null,ok:record.status==='success',status:record.error||'Ausgeführt',source:'KI-Moderation'});
   }
-  async testLog(){const ch=await this.logChannel();await ch.send(notice('**Verbindung bestätigt**\nVoid Guard kann in diesen Kanal schreiben. Modus · '+this.store.config().mode));this.store.audit('Protokoll getestet',ch.id);}
+  async testLog(){const ch=await this.logChannel();await ch.send(notice('**Verbindung bestätigt**\nV-Mod kann in diesen Kanal schreiben. Modus · '+this.store.config().mode));this.store.audit('Protokoll getestet',ch.id);}
 }

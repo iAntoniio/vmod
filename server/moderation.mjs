@@ -57,7 +57,7 @@ async function apply(i,name,id,actor,reason,until,dm){
   if(member && actor.id!==guild.ownerId && actor.roles.highest.comparePositionTo(member.roles.highest)<=0)throw Error('Rollenhierarchie');
   if(member && name!=='unban' && (!member.manageable || (['timeout','untimeout'].includes(name)&&!member.moderatable)))throw Error('Bot-Rechte oder Rollenhierarchie');
   const account=member?.user;
-  let dmStatus='';
+  let dmStatus='',replaced=false;
   async function notify(){
     try{await (account||await i.client.users.fetch(id)).send(notice(guild.name+' · /'+name+(until?' bis <t:'+Math.floor(until/1000)+':f>':'')+'\n'+reason));dmStatus=' · DM gesendet';}
     catch{dmStatus=' · DM fehlgeschlagen';}
@@ -65,7 +65,7 @@ async function apply(i,name,id,actor,reason,until,dm){
   const auditReason=actor.id+' · '+reason;
   if(dm && ['kick','ban'].includes(name))await notify();
   if(name==='timeout'){
-    until=Math.max(until,member.communicationDisabledUntilTimestamp||0);
+    replaced=(member.communicationDisabledUntilTimestamp||0)>Date.now();
     await member.disableCommunicationUntil(new Date(until),auditReason);
   }
   if(name==='untimeout')await member.timeout(null,auditReason);
@@ -73,7 +73,7 @@ async function apply(i,name,id,actor,reason,until,dm){
   if(name==='unban')await guild.members.unban(id,auditReason);
   if(name==='kick')await member.kick(auditReason);
   if(dm && !['kick','ban'].includes(name))await notify();
-  return {status:'OK'+dmStatus,until};
+  return {status:'OK'+(replaced?' · bisheriger Timeout ersetzt':'')+dmStatus,until};
 }
 
 export async function moderate(i,store,escalation){

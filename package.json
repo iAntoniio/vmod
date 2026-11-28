@@ -1,6 +1,6 @@
 {
   "name": "void-guard",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "description": "Self-hosted Discord moderation bot with local AI, configurable AutoMod, linked accounts, audit logs, and a multilingual dashboard.",

@@ -25,7 +25,7 @@ export default function ChannelPicker({label,channels,value,onChange,optional=fa
       <Hash size={17}/><strong id={id+'-value'}>{current?.name||value||(optional?uiText("Kein Kanal"):uiText("Kanal auswählen"))}</strong><ChevronDown size={16}/>
     </button>
     {open&&<div className="vg-channel-menu">
-      <label className="vg-channel-search"><Search size={16}/><input autoFocus type="search" aria-label={label+" "+uiText("durchsuchen")} placeholder={uiText("Name oder Kanal-ID suchen")} value={search} onChange={e=>setSearch(e.target.value)}/></label>
+      <label className="vg-channel-search"><Search size={16}/><input autoFocus type="search" onKeyDown={e=>{if(e.key==='Enter')e.preventDefault();}} aria-label={label+" "+uiText("durchsuchen")} placeholder={uiText("Name oder Kanal-ID suchen")} value={search} onChange={e=>setSearch(e.target.value)}/></label>
       <div className="vg-channel-results">{options.map(c=><button type="button" key={c.id} className={'vg-channel-row'+(c.id===value?' chosen':'')} onClick={()=>{onChange(c.id);close();}}>
         <Hash size={15}/><span>{c.name}</span>{c.id===value&&<Check size={16}/>}
       </button>)}{!options.length&&<p>{uiText("Keine Kanäle gefunden.")}</p>}</div>
