@@ -2594,5 +2594,149 @@
   "Lernphase fortsetzen": {
     "en": "Resume learning mode",
     "es": "Reanudar el aprendizaje"
+  },
+  "Menü durchsuchen": {
+    "en": "Search menu",
+    "es": "Buscar en el menú"
+  },
+  "Suche löschen": {
+    "en": "Clear search",
+    "es": "Borrar búsqueda"
+  },
+  "Kein Menüpunkt gefunden.": {
+    "en": "No matching pages.",
+    "es": "No se encontraron páginas."
+  },
+  "Regeln & Schutz": {
+    "en": "Rules & protection",
+    "es": "Reglas y protección"
+  },
+  "KI & Betrieb": {
+    "en": "AI & system",
+    "es": "IA y sistema"
+  },
+  "Mod-Team": {
+    "en": "Mod team",
+    "es": "Equipo de moderación"
+  },
+  "Server-Schutz": {
+    "en": "Server protection",
+    "es": "Protección del servidor"
+  },
+  "Einträge werden geladen …": {
+    "en": "Loading entries…",
+    "es": "Cargando registros…"
+  },
+  "Neue KI-Prüfungen und AutoMod sind pausiert. Manuelle Mod-Befehle bleiben verfügbar.": {
+    "en": "New AI checks and AutoMod are paused. Manual moderation commands remain available.",
+    "es": "Las nuevas revisiones de IA y AutoMod están en pausa. Puedes seguir usando los comandos de moderación manual."
+  },
+  "Beim Fortsetzen prüft die KI wieder ohne automatische KI-Maßnahmen.": {
+    "en": "Resuming restarts AI review without automatic AI actions.",
+    "es": "Al reanudar, la IA volverá a revisar mensajes sin aplicar medidas automáticas."
+  },
+  "Private Auditkanäle einrichten": {
+    "en": "Set up private audit channels",
+    "es": "Configurar canales de auditoría privados"
+  },
+  "Aufteilung in Discord": {
+    "en": "Discord channel layout",
+    "es": "Distribución en Discord"
+  },
+  "Ein Sammelkanal": {
+    "en": "One shared channel",
+    "es": "Un canal central"
+  },
+  "Fünf Kategorien": {
+    "en": "Five categories",
+    "es": "Cinco categorías"
+  },
+  "Zustellung eingerichtet.": {
+    "en": "Delivery configured.",
+    "es": "Envío configurado."
+  },
+  "Einrichtung läuft …": {
+    "en": "Setting up…",
+    "es": "Configurando…"
+  },
+  "In Discord einrichten": {
+    "en": "Set up in Discord",
+    "es": "Configurar en Discord"
+  },
+  "Zugriff haben V-Mod, Discord-Administratoren und die unter Mod-Team gewählten Bot-Admin-Rollen.": {
+    "en": "Access is granted to V-Mod, Discord administrators and the bot admin roles selected under Mod team.",
+    "es": "Tienen acceso V-Mod, los administradores de Discord y los roles de administrador del bot seleccionados en Equipo de moderación."
+  },
+  "Beim Wechsel bleibt der alte Kanalverlauf erhalten. Manuell konfigurierte Ziele erhalten weiterhin Logs. Quellen für Nachrichten und Rollen wählst du unter Server-Schutz.": {
+    "en": "Switching layouts preserves channel history. Manual destinations still receive logs. Choose message and role sources under Server protection.",
+    "es": "Al cambiar la distribución se conserva el historial. Los destinos manuales siguen recibiendo registros. Configura los eventos de mensajes y roles en Protección del servidor."
+  },
+  "Hauptkanal": {
+    "en": "Default channel",
+    "es": "Canal principal"
+  },
+  "Kategorien": {
+    "en": "Categories",
+    "es": "Categorías"
+  },
+  "Acht Kategorien": {
+    "en": "Eight categories",
+    "es": "Ocho categorías"
+  },
+  "Bearbeitete Nachrichten": {
+    "en": "Message edits",
+    "es": "Mensajes editados"
+  },
+  "Gelöschte Nachrichten": {
+    "en": "Deleted messages",
+    "es": "Mensajes eliminados"
+  },
+  "Nachrichtenbereinigung": {
+    "en": "Message cleanup",
+    "es": "Limpieza de mensajes"
+  },
+  "Einrichtung ändern": {
+    "en": "Configure Discord channels",
+    "es": "Configurar canales de Discord"
+  },
+  "Log-Vorschau": {
+    "en": "Log preview",
+    "es": "Vista previa del registro"
+  },
+  "Für dieses Ereignis ist keine Zustellung aktiv.": {
+    "en": "Delivery is off for this event.",
+    "es": "El envío está desactivado para este evento."
+  },
+  "Lesen oder Senden fehlt.": {
+    "en": "Missing view or send permission.",
+    "es": "Falta permiso para ver o enviar."
+  },
+  "Zielkanal nicht gefunden.": {
+    "en": "Destination channel not found.",
+    "es": "No se encuentra el canal de destino."
+  },
+  "Kein Zielkanal gewählt.": {
+    "en": "No destination selected.",
+    "es": "Ningún destino seleccionado."
+  },
+  "Zusätzliche Kanalziele": {
+    "en": "Additional destinations",
+    "es": "Destinos adicionales"
+  },
+  "Verwerfen": {
+    "en": "Discard",
+    "es": "Descartar"
+  },
+  "Regelverstoß": {
+    "en": "Rule violation",
+    "es": "Infracción"
+  },
+  "Wiederholte Beleidigungen": {
+    "en": "Repeated insults",
+    "es": "Insultos reiterados"
+  },
+  "Timeouts": {
+    "en": "Timeouts",
+    "es": "Aislamientos"
   }
 }

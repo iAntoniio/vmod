@@ -1,6 +1,7 @@
 import {installedVersion,installId} from '../shared/updates.mjs';
 import {registeredCommands} from './commands.mjs';
 import {getReport} from './reports.mjs';
+import {setupAudit,auditGroups,compactGroups,routing,channelRoutes} from './audit-setup.mjs';
 import {security,securitySchema} from './server-audit.mjs';
 import {simulate} from './automod.mjs';
 import {draftRules} from './rule-drafts.mjs';
@@ -37,7 +38,7 @@ export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown,update
   app.get('/api/mod-audit', (req,res)=>{
     const guild=store.config().guildId;
     const page=z.coerce.number().int().min(1).max(1000000).parse(req.query.page||1);
-    const routes=store.db.prepare('SELECT body FROM mod_routes WHERE guild=? ORDER BY channel').all(guild).map(r=>JSON.parse(r.body));
+    const routes=channelRoutes(store.db,guild);
     const q=z.string().trim().max(250).parse(req.query.q??'');
     const action=z.enum(['','settings',...Object.keys(actions)]).parse(req.query.action??'');
     const outcome=z.enum(['','success','failure']).parse(req.query.outcome??'');
@@ -64,7 +65,26 @@ export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown,update
       }
       return e;
     });
-    res.json({guild,security:security(store.db,guild),team:staffSettings(store.db,guild),routes,actions,fields,more:rows.length>30,events});
+    res.json({guild,auditGroups,compactGroups,routing:routing(store.db,guild),security:security(store.db,guild),team:staffSettings(store.db,guild),routes,actions,fields,more:rows.length>30,events});
+  });
+  app.put('/api/mod-audit/routing',(req,res)=>{
+    const guild=store.config().guildId;
+    if(!guild||guild!==req.body.guild)return res.status(409).json({error:'Serverauswahl geändert.'});
+    const id=z.string().regex(/^\d{17,20}$/);
+    const groups=Object.fromEntries(Object.entries(auditGroups).map(([key,actions])=>[key,z.object({
+      enabled:z.boolean(),target:z.union([id,z.enum(['main','existing'])]),actions:z.array(z.enum(actions)).max(actions.length)
+    }).optional()]));
+    const next=z.object({main:z.union([id,z.literal('')]),groups:z.object(groups).strict(),profiles:z.record(id,z.array(z.enum(Object.keys(fields))).min(1).max(Object.keys(fields).length))}).parse(req.body.routing);
+    const before=routing(store.db,guild);
+    if(JSON.stringify(before)!==JSON.stringify(req.body.previous))return res.status(409).json({error:'Einrichtung wurde geändert. Bitte neu laden.'});
+    store.changeSettings(guild,'Audit-Zustellung',before,next,()=>store.db.prepare('INSERT OR REPLACE INTO audit_routing VALUES(?,?)').run(guild,JSON.stringify(next)),'Lokales Dashboard');
+    res.json(next);
+  });
+  app.post('/api/mod-audit/setup',async(req,res)=>{
+    const input=z.object({guild:z.string().regex(/^\d{17,20}$/),layout:z.enum(['single','split','detailed'])}).parse(req.body);
+    const guild=bot.client?.guilds.cache.get(input.guild);
+    if(!guild||store.config().guildId!==input.guild)return res.status(409).json({error:'Bitte V-Mod mit dem gewählten Server verbinden.'});
+    res.json(await setupAudit(store,guild,input.layout,Object.keys(fields)));
   });
   app.put('/api/mod-audit/security',(req,res)=>{
     const guild=store.config().guildId;
@@ -92,7 +112,14 @@ export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown,update
     if(!guild||guild!==req.body.guild)return res.status(409).json({error:'Serverauswahl geändert.'});
     const route=routeSchema.parse(req.body);
     const old=store.db.prepare('SELECT body FROM mod_routes WHERE guild=? AND channel=?').get(guild,route.channel);
-    store.changeSettings(guild,'Protokollkanal '+route.channel,old?JSON.parse(old.body):{},route,()=>store.db.prepare('INSERT OR REPLACE INTO mod_routes VALUES(?,?,?)').run(guild,route.channel,JSON.stringify(route)),'Lokales Dashboard');
+    store.changeSettings(guild,'Protokollkanal '+route.channel,old?JSON.parse(old.body):{},route,()=>{
+      store.db.prepare('INSERT OR REPLACE INTO mod_routes VALUES(?,?,?)').run(guild,route.channel,JSON.stringify(route));
+      const config=routing(store.db,guild);
+      if(config.profiles[route.channel]){
+        config.profiles[route.channel]=route.fields;
+        store.db.prepare('UPDATE audit_routing SET body=? WHERE guild=?').run(JSON.stringify(config),guild);
+      }
+    },'Lokales Dashboard');
     res.json({ok:true});
   });
   app.delete('/api/mod-audit/route',(req,res)=>{

@@ -1,4 +1,6 @@
 import {staffSettings,teamChannel,isTeam} from './team.mjs';
+import {checkPrivate,auditGroups,routing,channelRoutes} from './audit-setup.mjs';
+import {destinations} from '../shared/audit-routing.mjs';
 import {ContainerBuilder,TextDisplayBuilder,ActionRowBuilder,ButtonBuilder,ButtonStyle,MessageFlags,escapeMarkdown} from 'discord.js';
 import {randomUUID} from 'node:crypto';
 import {z} from 'zod';
@@ -13,10 +15,28 @@ export function notice(text, flags=0){
 }
 export function auditCard(event,visible,{staff=false,controls=false,channelId}={}){
   const values={before:escapeMarkdown(event.before??'–'),after:escapeMarkdown(event.after??'–'),channel:event.channel?'<#'+event.channel+'>':'–',caseId:event.key||'–',user:event.user?'<@'+event.user+'>':(event.action==='purge'?'Mehrere Accounts':'Unbekannt'),id:event.user||'–',alts:event.alts.map(id=>'<@'+id+'> ('+id+')').join(', ')||'Keine',reason:escapeMarkdown(event.reason||'Ohne Angabe'),moderator:event.moderator?'<@'+event.moderator+'>':'Unbekannt',until:event.until?stamp(event.until):'–',status:escapeMarkdown(event.status),time:stamp(event.time),source:event.source};
-  const card=new ContainerBuilder().setAccentColor(event.ok?0x9281ec:0xd96666);
+  const accents={ban:0xdc7382,kick:0xdc7382,timeout:0xe8b568,warn:0xe8b568,unban:0x64bea2,untimeout:0x64bea2,messageEdit:0x73ace4,messageDelete:0x73ace4,delete:0x73ace4,purge:0x73ace4};
+  const card=new ContainerBuilder().setAccentColor(event.ok?(accents[event.action]??0x9281ec):0xd96666);
   if(staff)visible=['user','reason','until','moderator','caseId','alts','status','time','id','source'].filter(k=>visible.includes(k) && (k!=='until'||event.until) && (k!=='alts'||event.alts.length));
-  const lines=visible.map(key=>'**'+fields[key]+'** · '+values[key].slice(0,850));
-  card.addTextDisplayComponents(new TextDisplayBuilder().setContent('## '+actions[event.action]+'\n'+lines.join('\n').slice(0,3800)));
+  const selected=new Set(visible);
+  const groups=[
+    ['user','channel','moderator','alts','until','reason','before','after'],
+    ['status','time','source','id','caseId'],
+  ];
+  card.addTextDisplayComponents(t=>t.setContent('## '+actions[event.action]));
+  let remaining=3550;
+  for(const [index,keys] of groups.entries()){
+    const lines=keys.filter(k=>selected.has(k) && values[k]!=null && values[k]!=='-' && (k!=='alts'||event.alts.length)).map(k=>{
+      const value=String(values[k]??'-').slice(0,850);
+      if(['before','after','reason'].includes(k))return '**'+fields[k]+'**\n'+value;
+      return (index?'-# ':'')+fields[k]+' · '+value;
+    });
+    if(!lines.length||remaining<1)continue;
+    const body=lines.join(index?'\n':'\n\n').slice(0,remaining);
+    if(index)card.addSeparatorComponents(s=>s);
+    card.addTextDisplayComponents(t=>t.setContent(body));
+    remaining-=body.length;
+  }
   if(staff && event.batch?.length>1){
     const failed=event.batch.filter(e=>!e.ok);
     const summary='**Alt-Pool · '+(event.batch.length-failed.length)+' von '+event.batch.length+' erfolgreich**';
@@ -67,12 +87,14 @@ export async function deliverAudit(store,guild,event){
       if(message?.id)store.db.prepare('INSERT OR REPLACE INTO mod_receipts VALUES(?,?,?,?)').run(guild.id,key,ch.id,message.id);
     }catch(e){store.audit('Mod-Bestätigung fehlgeschlagen',key+' · '+e.message,'warn');}
   }
-  for(const row of store.db.prepare('SELECT body FROM mod_routes WHERE guild=?').all(guild.id)){
-    const route=JSON.parse(row.body);
-    if(!route.actions.includes(event.action))continue;
+  const category=Object.entries(auditGroups).find(([,actions])=>actions.includes(event.action));
+  const routes=channelRoutes(store.db,guild.id);
+  for(const route of category?destinations(routing(store.db,guild.id),...category,routes,event.action):[]){
     try{
-      const ch=await guild.channels.fetch(route.channel);
+      const managed=store.db.prepare('SELECT 1 FROM audit_setup WHERE guild=? AND channel=?').get(guild.id,route.channel);
+      const ch=await guild.channels.fetch(route.channel,managed?{force:true}:undefined);
       if(ch?.guildId!==guild.id || !ch.isSendable())throw Error('Channel nicht erreichbar');
+      if(managed)checkPrivate(ch,guild,team.adminRoles);
       await ch.send(auditCard(event,route.fields));
     }catch(e){store.audit('Audit-Zustellung fehlgeschlagen',route.channel+' · '+key+' · '+e.message,'warn');}
   }

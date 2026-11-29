@@ -9,6 +9,9 @@ export class Store {
     if (directory !== ':memory:') mkdirSync(directory, {recursive:true});
     this.db = new DatabaseSync(directory === ':memory:' ? directory : join(directory,'void.sqlite'));
     this.db.exec(`PRAGMA journal_mode=WAL;
+      CREATE TABLE IF NOT EXISTS audit_routing(guild TEXT PRIMARY KEY,body TEXT NOT NULL);
+      CREATE TABLE IF NOT EXISTS audit_setup(guild TEXT,slot TEXT,channel TEXT,PRIMARY KEY(guild,slot));
+      CREATE INDEX IF NOT EXISTS audit_setup_channel ON audit_setup(guild,channel);
       CREATE TABLE IF NOT EXISTS server_security(guild TEXT PRIMARY KEY,body TEXT NOT NULL);
       CREATE TABLE IF NOT EXISTS raid_restore(guild TEXT,channel TEXT,kind TEXT,previous INTEGER,applied INTEGER,until INTEGER,PRIMARY KEY(guild,channel,kind));
       CREATE TABLE IF NOT EXISTS reports(guild TEXT,id TEXT,body TEXT NOT NULL,PRIMARY KEY(guild,id));
