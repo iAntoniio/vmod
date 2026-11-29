@@ -29,6 +29,7 @@ export const configSchema = z.object({
   dailyRequestLimit: z.number().int().min(10).max(100000),
   retentionDays: z.number().int().min(1).max(90),
   discordUpdateNotices: z.boolean().default(true),
+  reportLanguage:z.enum(['de','en','es']).optional(),
   autoConnect: z.boolean(),
   excludedChannels: z.array(snowflake).max(200),
   excludedRoles: z.array(snowflake).max(200),

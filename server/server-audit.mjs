@@ -23,7 +23,8 @@ export function registerAudit(bot,client){
   client.on(Events.MessageBulkDelete,messages=>{for(const m of messages.values())message('messageDelete',m).catch(fail);});
   client.on(Events.GuildAuditLogEntryCreate,(entry,guild)=>{
     if(entry.action!==AuditLogEvent.MemberRoleUpdate||guild.id!==bot.store.config().guildId||!security(bot.store.db,guild.id).roles)return;
-    const changes=(entry.changes||[]).filter(c=>['$add','$remove'].includes(c.key)).flatMap(c=>(c.new||c.old||[]).map(r=>(c.key==='$add'?'+ ':'− ')+r.name+' ('+r.id+')'));
-    if(changes.length)recordAudit(bot.store,guild,{key:'roles:'+entry.id,time:entry.createdTimestamp,action:'roleChange',user:entry.targetId,moderator:entry.executorId,reason:changes.join('\n'),ok:true,status:'Erfasst',source:'Server-Audit'}).catch(fail);
+    const roleChanges=(entry.changes||[]).filter(c=>['$add','$remove'].includes(c.key))
+      .flatMap(c=>(c.new||c.old||[]).map(r=>({added:c.key==='$add',id:r.id,name:r.name})));
+    if(roleChanges.length)recordAudit(bot.store,guild,{key:'roles:'+entry.id,time:entry.createdTimestamp,action:'roleChange',user:entry.targetId,moderator:entry.executorId,executorBot:entry.executor?.bot===true,roleChanges,reason:entry.reason||'',ok:true,status:'Erfasst',source:'Server-Audit'}).catch(fail);
   });
 }

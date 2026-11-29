@@ -213,6 +213,15 @@ export function createApp({store,secrets,ai,bot,root,port=4317,onShutdown,update
     const next=configSchema.parse({...c,rules:[...c.rules,...additions],mode:c.mode==='paused'?'paused':'shadow'});
     store.saveConfig(next,'Lokales Dashboard');bot.pause();res.json({added:additions.length});
   });
+  app.put('/api/language',async(req,res)=>{
+    const language=z.enum(['de','en','es']).parse(req.body.language);
+    const config=store.config();
+    if(language!==config.reportLanguage){
+      store.saveConfig({...config,reportLanguage:language},'Dashboard');
+      await bot.registerCommands?.();
+    }
+    res.json({language});
+  });
   app.put('/api/config',(req,res)=>{
     const old=store.config();const c=configSchema.parse({...old,...req.body,mode:old.mode});
     if(old.guildId!==c.guildId||policyVersion(old)!==policyVersion(c))c.mode='shadow';

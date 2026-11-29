@@ -1,4 +1,5 @@
 import {staffSettings,teamChannel,isTeam} from './team.mjs';
+import {reportText,measureStatus} from '../shared/report-language.mjs';
 import {checkPrivate,auditGroups,routing,channelRoutes} from './audit-setup.mjs';
 import {destinations} from '../shared/audit-routing.mjs';
 import {ContainerBuilder,TextDisplayBuilder,ActionRowBuilder,ButtonBuilder,ButtonStyle,MessageFlags,escapeMarkdown} from 'discord.js';
@@ -13,7 +14,8 @@ const stamp=t=>'<t:'+Math.floor(t/1000)+':f>';
 export function notice(text, flags=0){
   return {flags:MessageFlags.IsComponentsV2|flags,components:[new TextDisplayBuilder().setContent(text)],allowedMentions:{parse:[]}};
 }
-export function auditCard(event,visible,{staff=false,controls=false,channelId}={}){
+export function auditCard(event,visible,{staff=false,controls=false,channelId,lang='de'}={}){
+  const tr=key=>reportText(lang,key);
   const values={before:escapeMarkdown(event.before??'–'),after:escapeMarkdown(event.after??'–'),channel:event.channel?'<#'+event.channel+'>':'–',caseId:event.key||'–',user:event.user?'<@'+event.user+'>':(event.action==='purge'?'Mehrere Accounts':'Unbekannt'),id:event.user||'–',alts:event.alts.map(id=>'<@'+id+'> ('+id+')').join(', ')||'Keine',reason:escapeMarkdown(event.reason||'Ohne Angabe'),moderator:event.moderator?'<@'+event.moderator+'>':'Unbekannt',until:event.until?stamp(event.until):'–',status:escapeMarkdown(event.status),time:stamp(event.time),source:event.source};
   const accents={ban:0xdc7382,kick:0xdc7382,timeout:0xe8b568,warn:0xe8b568,unban:0x64bea2,untimeout:0x64bea2,messageEdit:0x73ace4,messageDelete:0x73ace4,delete:0x73ace4,purge:0x73ace4};
   const card=new ContainerBuilder().setAccentColor(event.ok?(accents[event.action]??0x9281ec):0xd96666);
@@ -23,13 +25,21 @@ export function auditCard(event,visible,{staff=false,controls=false,channelId}={
     ['user','channel','moderator','alts','until','reason','before','after'],
     ['status','time','source','id','caseId'],
   ];
-  card.addTextDisplayComponents(t=>t.setContent('## '+actions[event.action]));
+  card.addTextDisplayComponents(t=>t.setContent('## '+tr(actions[event.action])));
   let remaining=3550;
   for(const [index,keys] of groups.entries()){
     const lines=keys.filter(k=>selected.has(k) && values[k]!=null && values[k]!=='-' && (k!=='alts'||event.alts.length)).map(k=>{
-      const value=String(values[k]??'-').slice(0,850);
-      if(['before','after','reason'].includes(k))return '**'+fields[k]+'**\n'+value;
-      return (index?'-# ':'')+fields[k]+' · '+value;
+      let value=String(values[k]??'-').slice(0,850);
+      if(k==='status')value=measureStatus(lang,value);
+      if(event.action==='roleChange'&&k==='reason'){
+        if(!event.roleChanges)return '**'+tr('Rollenänderung')+'**\n'+value;
+        const changes=event.roleChanges.map(r=>tr(r.added?'Rolle vergeben':'Rolle entfernt')+' · '+(/^\d{17,20}$/.test(r.id)?'<@&'+r.id+'>':escapeMarkdown(r.name))).join('\n');
+        return changes+(event.reason?'\n**'+tr('Grund')+'**\n'+value:'');
+      }
+      if(event.action==='roleChange'&&k==='moderator')return tr('Ausgeführt von')+' · '+tr(value)+(event.executorBot?' (Bot)':'');
+      if(['source','alts','moderator'].includes(k))value=tr(value);
+      if(['before','after','reason'].includes(k))return '**'+tr(fields[k])+'**\n'+value;
+      return (index?'-# ':'')+tr(fields[k])+' · '+value;
     });
     if(!lines.length||remaining<1)continue;
     const body=lines.join(index?'\n':'\n\n').slice(0,remaining);
@@ -43,7 +53,7 @@ export function auditCard(event,visible,{staff=false,controls=false,channelId}={
     card.addTextDisplayComponents(t=>t.setContent(summary+(failed.length?'\n'+failed.map(e=>'<@'+e.user+'> · '+escapeMarkdown(e.status)).join('\n').slice(0,800):'')));
   }
   if(staff&&event.action==='purge')card.addTextDisplayComponents(t=>t.setContent('Kanal · <#'+event.channel+'>'));
-  if(staff&&event.reportId)card.addTextDisplayComponents(t=>t.setContent('**Meldeakte** · '+event.reportId));
+  if(staff&&event.reportId)card.addTextDisplayComponents(t=>t.setContent('**'+tr('Meldeakte')+'** · '+event.reportId));
   if(staff&&event.incidents?.length>1){
     card.addTextDisplayComponents(t=>t.setContent('**Wiederholte Warnungen · letzte 24 Stunden**\n'+event.incidents.slice(-5).map(e=>stamp(e.time)+' · '+escapeMarkdown(e.reason).slice(0,180)).join('\n')));
     card.addActionRowComponents(new ActionRowBuilder().addComponents(new ButtonBuilder().setCustomId('warn-timeout:'+event.key).setLabel('Timeout festlegen').setStyle(ButtonStyle.Secondary)));
@@ -83,7 +93,7 @@ export async function deliverAudit(store,guild,event){
   if(team.channel && event.source!=='Server-Audit'){
     try{
       const ch=await teamChannel(guild,team);
-      const message=await ch.send(auditCard(event,Object.keys(fields),{staff:true}));
+      const message=await ch.send(auditCard(event,Object.keys(fields),{staff:true,lang:store.config().reportLanguage}));
       if(message?.id)store.db.prepare('INSERT OR REPLACE INTO mod_receipts VALUES(?,?,?,?)').run(guild.id,key,ch.id,message.id);
     }catch(e){store.audit('Mod-Bestätigung fehlgeschlagen',key+' · '+e.message,'warn');}
   }
@@ -95,7 +105,7 @@ export async function deliverAudit(store,guild,event){
       const ch=await guild.channels.fetch(route.channel,managed?{force:true}:undefined);
       if(ch?.guildId!==guild.id || !ch.isSendable())throw Error('Channel nicht erreichbar');
       if(managed)checkPrivate(ch,guild,team.adminRoles);
-      await ch.send(auditCard(event,route.fields));
+      await ch.send(auditCard(event,route.fields,{lang:store.config().reportLanguage}));
     }catch(e){store.audit('Audit-Zustellung fehlgeschlagen',route.channel+' · '+key+' · '+e.message,'warn');}
   }
   return event;

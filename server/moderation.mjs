@@ -1,3 +1,4 @@
+import {reportText,measureStatus} from '../shared/report-language.mjs';
 import {getReport,reportCard,publish} from './reports.mjs';
 import {staffSettings,isTeam} from './team.mjs';
 import {notice,auditCard,recordAudit,deliverAudit,withBatch,fields,actions} from './mod-audit.mjs';
@@ -48,7 +49,7 @@ export function link(db,guild,user,alt){
   }catch(e){db.exec('ROLLBACK');throw e;}
 }
 
-async function apply(i,name,id,actor,reason,until,dm){
+async function apply(i,name,id,actor,reason,until,dm,lang){
   const guild=i.guild;
   if(id===actor.id || id===guild.ownerId || id===i.client.user.id) throw Error('Geschützter Account');
   let member;
@@ -59,7 +60,7 @@ async function apply(i,name,id,actor,reason,until,dm){
   const account=member?.user;
   let dmStatus='',replaced=false;
   async function notify(){
-    try{await (account||await i.client.users.fetch(id)).send(notice(guild.name+' · /'+name+(until?' bis <t:'+Math.floor(until/1000)+':f>':'')+'\n'+reason));dmStatus=' · DM gesendet';}
+    try{await (account||await i.client.users.fetch(id)).send(notice(guild.name+' · /'+name+(until?' '+reportText(lang,'Bis')+' <t:'+Math.floor(until/1000)+':f>':'')+'\n'+reason));dmStatus=' · DM gesendet';}
     catch{dmStatus=' · DM fehlgeschlagen';}
   }
   const auditReason=actor.id+' · '+reason;
@@ -77,7 +78,8 @@ async function apply(i,name,id,actor,reason,until,dm){
 }
 
 export async function moderate(i,store,escalation){
-  const name=escalation?'timeout':i.commandName;
+  const name=escalation?(escalation.action||'timeout'):i.commandName;
+  const lang=store.config().reportLanguage||'de',t=k=>reportText(lang,k);
   if(!Object.hasOwn(permissions,name))return;
   await i.deferReply({flags:MessageFlags.Ephemeral});
   const lines=[];
@@ -96,7 +98,7 @@ export async function moderate(i,store,escalation){
     }
     if(name==='fall'){
       const key=i.options.getString('id',true).trim();
-      if(key.startsWith('M-')){const report=getReport(store.db,i.guildId,key);if(!report)throw Error('Meldung nicht gefunden.');await i.editReply(reportCard(i.guildId,report));return;}
+      if(key.startsWith('M-')){const report=getReport(store.db,i.guildId,key);if(!report)throw Error('Meldung nicht gefunden.');await i.editReply(reportCard(i.guildId,report,lang));return;}
       const row=store.db.prepare('SELECT key,body FROM mod_events WHERE guild=? AND key=?').get(i.guildId,key);
       if(!row || JSON.parse(row.body).action==='settings'||JSON.parse(row.body).source==='Server-Audit')throw Error('Keine Maßnahme mit dieser Fall-ID gefunden.');
       await i.editReply(auditCard(withBatch(store.db,i.guildId,{...JSON.parse(row.body),key:row.key}),Object.keys(fields),{staff:true,controls:true,channelId:i.channelId}));
@@ -145,26 +147,28 @@ export async function moderate(i,store,escalation){
     }else{
       const ids=['timeout','untimeout','ban','unban'].includes(name)?pool(db,g,user):[user];
       const reason=escalation?.reason??i.options.getString('reason',true);
-      const reportId=escalation?null:i.options.getString('meldung')?.trim();
-      if(reportId&&getReport(db,g,reportId)?.source.user!==user)throw Error('Melde-ID und Zielaccount passen nicht zusammen.');
+      const reportId=escalation?escalation.reportId:i.options.getString('meldung')?.trim();
+      const report=reportId&&getReport(db,g,reportId);
+      if(reportId&&report?.source.user!==user)throw Error('Melde-ID und Zielaccount passen nicht zusammen.');
+      if(escalation?.reportId&&report.decision)throw Error('Der Fall ist bereits abgeschlossen.');
       const until=name==='timeout'?Date.now()+duration(escalation?.duration??i.options.getString('time',true)):null;
-      if(escalation&&!store.claim("warning-timeout:"+g+":"+escalation.key))throw Error("Dieser Vorfall wurde bereits für einen Timeout verwendet.");
+      if(escalation&&!reportId&&!store.claim("warning-timeout:"+g+":"+escalation.key))throw Error("Dieser Vorfall wurde bereits für einen Timeout verwendet.");
       const events=[];
       const linked=pool(db,g,user);
       for(const id of ids){
         let status,effectiveUntil=until;
-        try{({status,until:effectiveUntil}=await apply(i,name,id,actor,reason,until,escalation?false:i.options.getBoolean('dm')));}
+        try{({status,until:effectiveUntil}=await apply(i,name,id,actor,reason,until,escalation?Boolean(escalation.dm):i.options.getBoolean('dm'),lang));}
         catch(e){status='Fehlgeschlagen · '+e.message;}
         store.audit('/'+name,actor.id+' → '+id+' · '+reason+' · '+status);
-        events.push(await recordAudit(store,i.guild,{reportId,operation:i.id,key:i.id+':'+id,action:name,user:id,alts:linked.filter(other=>other!==id),moderator:actor.id,reason,until:effectiveUntil,status,ok:status.startsWith('OK'),source:'Slash-Command'},{deferDelivery:true}));
+        events.push(await recordAudit(store,i.guild,{reportId,operation:i.id,key:i.id+':'+id,action:name,user:id,alts:linked.filter(other=>other!==id),moderator:actor.id,reason,until:effectiveUntil,status,ok:status.startsWith('OK'),source:escalation?.reportId?'Report':'Slash-Command'},{deferDelivery:true}));
       }
       for(const event of events)await deliverAudit(store,i.guild,{...event,batch:events});
       if(reportId)try{await publish(store,i.guild,reportId);}catch(e){store.audit('Meldekarte nicht aktualisiert',e.message,'warn');}
-      lines.push(events.filter(e=>e.ok).length+' erfolgreich · '+events.filter(e=>!e.ok).length+' fehlgeschlagen.');
-      for(const event of events.filter(e=>!e.ok))lines.push(event.user+' · '+event.status);
+      lines.push(events.filter(e=>e.ok).length+' '+t('Erfolgreich')+' · '+events.filter(e=>!e.ok).length+' '+t('Fehlgeschlagen'));
+      for(const event of events.filter(e=>!e.ok))lines.push(event.user+' · '+measureStatus(lang,event.status));
 
     }
-  }catch(e){lines.push(e.message);}
+  }catch(e){lines.push(t(e.message));}
   let chunk='',first=true;
   for(const line of lines){
     if((chunk+line).length>1900){await send(chunk);chunk='';}

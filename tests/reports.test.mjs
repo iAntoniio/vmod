@@ -1,7 +1,31 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {Store} from '../server/store.mjs';
-import {addReport,getReport,updateReport,reportCard} from '../server/reports.mjs';
+import {addReport,getReport,updateReport,reportCard,reportInteraction} from '../server/reports.mjs';
+
+test('Spanish report form executes a timeout against the reported author and links the audit',async t=>{
+  const store=new Store(':memory:');t.after(()=>store.close());
+  const guildId='123456789012345678',target='223456789012345678',actor='323456789012345678';
+  store.saveConfig({...store.config(),guildId,reportLanguage:'es'});
+  const {id}=addReport(store.db,guildId,{id:'423456789012345678',user:target,attachments:[],text:'original',channel:guildId},null,actor,'motivo');
+  const record=getReport(store.db,guildId,id);
+  for(const [lang,label] of [['de','Maßnahme ergreifen'],['es','Tomar medidas'],['en','Take action']]){
+    assert.ok(JSON.stringify(reportCard(guildId,record,lang).components[0].toJSON()).includes(label));
+  }
+  let timeout,form,result;
+  const moderator={id:actor,permissions:{has:()=>true}};
+  const guild={id:guildId,ownerId:actor,members:{fetch:async arg=>(arg.user||arg)===actor?moderator:{
+    manageable:true,moderatable:true,disableCommunicationUntil:async until=>{timeout=until;}
+  }}};
+  const i={id:'action',customId:'report:measure:'+id+':timeout',guildId,guild,user:{id:actor},client:{user:{id:'bot'}},
+    isButton:()=>true,showModal:async modal=>{form=modal.toJSON();},deferReply:async()=>{},editReply:async p=>{result=p.components[0].toJSON().content;}};
+  await reportInteraction(i,store);
+  assert.equal(form.title,'Aislamiento');
+  await reportInteraction({...i,isButton:()=>false,fields:{getTextInputValue:k=>({text:'Spam',duration:'1d',dm:'no'})[k]}},store);
+  assert.ok(timeout>Date.now());assert.match(result,/Correcto/);
+  const [event]=getReport(store.db,guildId,id).measures;
+  assert.equal(event.user,target);assert.equal(event.reason,'Spam');assert.equal(event.action,'timeout');
+});
 
 test('Reports keep original evidence and group distinct reporters within one guild',()=>{
  const s=new Store(':memory:');

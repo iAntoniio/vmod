@@ -1,3 +1,4 @@
+import {reportText} from '../shared/report-language.mjs';
 import {uiText, uiLocale} from './language';
 import AuditRouting from './AuditRouting';
 import {Ban, Clock3, MessageSquare, Shield, SlidersHorizontal, TriangleAlert, UserRoundCheck, UsersRound} from 'lucide-react';
@@ -96,7 +97,7 @@ function EventRow({e,data}){
     return String(v)||uiText("Keine");
   }
   const info=setting?{'Quelle':e.source}:{
-    ...(e.channel?{Kanal:e.channel}:{}),...(e.reportId?{Meldeakte:e.reportId}:{}),...(e.before!=null?{'Alter Text':e.before}:{}),...(e.after!=null?{'Neuer Text':e.after}:{}),'Fall-ID':e.key,'Nutzer-ID':e.user,'Grund':e.reason||uiText("Ohne Angabe"),'Moderator':e.moderator||uiText("Unbekannt"),
+    ...(e.channel?{Kanal:e.channel}:{}),...(e.reportId?{Meldeakte:e.reportId}:{}),...(e.before!=null?{'Alter Text':e.before}:{}),...(e.after!=null?{'Neuer Text':e.after}:{}),'Fall-ID':e.key,'Nutzer-ID':e.user,...(e.action==='roleChange'?{[reportText(uiLocale,'Rollenänderung')]:e.roleChanges?.map(r=>reportText(uiLocale,r.added?'Rolle vergeben':'Rolle entfernt')+' · '+r.name).join('\n')||e.reason,...(e.roleChanges&&e.reason?{Grund:e.reason}:{}),[reportText(uiLocale,'Ausgeführt von')]:(e.moderator||uiText('Unbekannt'))+(e.executorBot?' (Bot)':'')}:{Grund:e.reason||uiText('Ohne Angabe'),Moderator:e.moderator||uiText('Unbekannt')}),
     'Ergebnis':e.status,'Quelle':e.source,...(e.until?{'Ablauf':date(e.until)}:{}),
     ...(e.alts?.length?{'Verknüpfte Accounts':e.alts.join(', ')}:{}),
     ...(e.activeUsers && e.alts?.length?{'Aktuell im Pool':[e.user,...e.alts].map(id=>id+' · '+(e.activeUsers.includes(id)?'aktiv':uiText("kein aktiver Eintrag"))).join('\n')}:{}),

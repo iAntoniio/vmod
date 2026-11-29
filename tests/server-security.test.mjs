@@ -24,7 +24,7 @@ test('Server audit scopes messages to selected channels and keeps content out of
   await new Promise(setImmediate);
   const events=store.db.prepare("SELECT body FROM mod_events WHERE json_extract(body,'$.source')='Server-Audit'").all().map(r=>JSON.parse(r.body));
   assert.equal(events.length,3);assert.equal(events[0].before,'private content');assert.equal(events[0].moderator,null);
-  assert.equal(events[1].after,'edited');assert.equal(events[2].moderator,'mod');assert.equal(sent.length,1);assert.ok(!sent[0].includes('private content'));
+  assert.equal(events[1].after,'edited');assert.equal(events[2].moderator,'mod');assert.deepEqual(events[2].roleChanges,[{added:true,id:'role',name:'Admin'}]);assert.equal(events[2].reason,'');assert.equal(sent.length,1);assert.ok(!sent[0].includes('private content'));
  }finally{store.close();}
 });
 test('Raid slowmode restores a persisted prior value and preserves subsequent manual changes',async()=>{

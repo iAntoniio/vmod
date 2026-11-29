@@ -1,3 +1,4 @@
+import {reportText} from '../shared/report-language.mjs';
 import {channelTree} from '../shared/channel-tree.mjs';
 import {registerRaid,raidInteraction} from './raid.mjs';
 import {registerAudit,security} from './server-audit.mjs';
@@ -51,7 +52,16 @@ export class Bot {
   async registerCommands(){
     const guild=this.client?.guilds.cache.get(this.store.config().guildId);
     if(!guild)return;
-    try { for(const command of registeredCommands)await guild.commands.create(command); }
+    try {
+      const names=['de','en','es'].map(lang=>reportText(lang,reportCommand.name));
+      const name=reportText(this.store.config().reportLanguage,reportCommand.name);
+      const existing=(await guild.commands.fetch()).find(cmd=>cmd.type===reportCommand.type&&names.includes(cmd.name));
+      if(existing&&existing.name!==name)await guild.commands.edit(existing.id,{name});
+      for(const command of registeredCommands){
+        if(command===reportCommand&&existing)continue;
+        await guild.commands.create(command===reportCommand?{...command,name}:command);
+      }
+    }
     catch(e){this.fail('Slash-Commands konnten nicht registriert werden',e);}
   }
   disconnect(){this.stopRaid?.();this.epoch++;this.queue=[];this.context.clear();this.spam=new SpamDetector();this.client?.destroy();this.client=null;this.connectedAt=null;this.store.audit('Discord getrennt');}
@@ -206,7 +216,7 @@ export class Bot {
     }
     if(i.customId?.startsWith('raid:'))return raidInteraction(i,this.store);
     if(i.commandName==='purge'||i.customId?.startsWith('purge:'))return purge(i,this.store);
-    if((i.isMessageContextMenuCommand?.()&&i.commandName===reportCommand.name)||i.customId?.startsWith('report:'))return reportInteraction(i,this.store);
+    if((i.isMessageContextMenuCommand?.()&&['de','en','es'].some(lang=>i.commandName===reportText(lang,reportCommand.name)))||i.customId?.startsWith('report:'))return reportInteraction(i,this.store);
     if(i.customId?.startsWith('warn-timeout:')){
       const key=i.customId.slice('warn-timeout:'.length);
       const row=this.store.db.prepare('SELECT body FROM mod_events WHERE guild=? AND key=?').get(i.guildId,key);
