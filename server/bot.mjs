@@ -1,3 +1,4 @@
+import {channelTree} from '../shared/channel-tree.mjs';
 import {registerRaid,raidInteraction} from './raid.mjs';
 import {registerAudit,security} from './server-audit.mjs';
 import {purge} from './purge.mjs';
@@ -58,9 +59,9 @@ export class Bot {
   fail(event,e){this.lastError=typeof e==='string'?e:String(e.message||'Unbekannter Fehler');this.store.audit(event,this.lastError,'error');}
   async catalog(){
     const c=this.store.config();const guild=this.client?.guilds.cache.get(c.guildId);if(!guild)return {channels:[],roles:[],permissions:[],name:null};
-    await Promise.all([guild.channels.fetch(),guild.roles.fetch()]);
+    await Promise.all([guild.channels.fetch(),guild.roles.fetch(),guild.channels.fetchActiveThreads().catch(()=>null)]);
     const me=await guild.members.fetchMe();
-    return {name:guild.name,channels:[...guild.channels.cache.values()].filter(ch=>[ChannelType.GuildText,ChannelType.GuildAnnouncement,ChannelType.GuildCategory,ChannelType.GuildForum,ChannelType.PublicThread,ChannelType.PrivateThread].includes(ch.type)).map(ch=>({id:ch.id,name:ch.name,type:ch.type,parentId:ch.parentId,canPost:ch.permissionsFor(me)?.has([PermissionsBitField.Flags.ViewChannel,PermissionsBitField.Flags.SendMessages])??false})).sort((a,b)=>a.name.localeCompare(b.name)),roles:[...guild.roles.cache.values()].filter(r=>r.id!==guild.id).sort((a,b)=>b.comparePositionTo(a)).map(r=>({id:r.id,name:r.name,color:r.hexColor})),permissions:['ViewChannel','ReadMessageHistory','SendMessages','EmbedLinks','ManageMessages','ModerateMembers'].map(name=>({name,ok:me.permissions.has(PermissionsBitField.Flags[name])}))};
+    return {name:guild.name,channels:channelTree([...guild.channels.cache.values()].filter(ch=>[ChannelType.GuildText,ChannelType.GuildAnnouncement,ChannelType.GuildCategory,ChannelType.GuildForum,ChannelType.GuildMedia,ChannelType.GuildVoice,ChannelType.GuildStageVoice,ChannelType.AnnouncementThread,ChannelType.PublicThread,ChannelType.PrivateThread].includes(ch.type)).map(ch=>({id:ch.id,name:ch.name,type:ch.type,parentId:ch.parentId,rawPosition:ch.rawPosition,canPost:ch.permissionsFor(me)?.has([PermissionsBitField.Flags.ViewChannel,PermissionsBitField.Flags.SendMessages])??false}))),roles:[...guild.roles.cache.values()].filter(r=>r.id!==guild.id).sort((a,b)=>b.comparePositionTo(a)).map(r=>({id:r.id,name:r.name,color:r.hexColor})),permissions:['ViewChannel','ReadMessageHistory','SendMessages','EmbedLinks','ManageMessages','ModerateMembers'].map(name=>({name,ok:me.permissions.has(PermissionsBitField.Flags[name])}))};
   }
   snapshot(m,member=m.member){return {guildId:m.guildId,channelId:m.channelId,parentId:m.channel.parentId,categoryId:m.channel.parent?.parentId,authorId:m.author.id,authorName:m.author.username,displayName:member?.displayName||m.author.username,bot:m.author.bot,webhook:!!m.webhookId,roles:member?[...member.roles.cache.keys()]:[],content:m.content||'',attachments:[...m.attachments.values()].map(a=>({id:a.id,name:a.name,size:a.size,contentType:a.contentType,url:a.url})),unsupportedMedia:m.stickers.size>0||m.embeds.some(e=>e.image||e.video||e.thumbnail),channelName:m.channel.name||m.channelId,messageId:m.id,revision:revisionOf(m),messageUrl:`https://discord.com/channels/${m.guildId}/${m.channelId}/${m.id}`,sentAt:m.createdAt.toISOString()};}
   async receive(m,edit=false){

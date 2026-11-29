@@ -2738,5 +2738,17 @@
   "Timeouts": {
     "en": "Timeouts",
     "es": "Aislamientos"
+  },
+  "Ohne Kategorie": {
+    "en": "Uncategorized",
+    "es": "Sin categoría"
+  },
+  "Ganze Kategorie": {
+    "en": "Entire category",
+    "es": "Categoría completa"
+  },
+  "Geerbt": {
+    "en": "Inherited",
+    "es": "Heredado"
   }
 }

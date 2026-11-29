@@ -20,7 +20,7 @@ export default function ChannelTools({draft,setDraft,policy}){
     try{setResult(await api('/automod/simulate',{channel,role,interval,messages:messages.split(/\r?\n/).filter(Boolean),automod:policy()}));}catch(e){setError(e.message);}
   }
   return <section className="panel automod-master"><h2>{uiText("Kanalregeln und Testbereich")}</h2>
-    <ChannelPicker label={uiText("Kanal")} channels={catalog.channels} value={channel} onChange={id=>{select(id);setResult([]);}}/>
+    <ChannelPicker label={uiText("Kanal")} channels={catalog.channels.filter(c=>c.type!==4)} value={channel} onChange={id=>{select(id);setResult([]);}}/>
     {channel&&<><details><summary>{uiText("Abweichende Filter für diesen Kanal")}</summary>{Object.entries(filters).map(([key,r])=><div className="setting-row" key={key}>
       <label>{uiText(r.name)}<select value={local[key]?(local[key].enabled?'on':'off'):'inherit'} onChange={e=>update(key,e.target.value==='inherit'?undefined:{...draft[key],enabled:e.target.value==='on'})}>
       <option value="inherit">{uiText("Servereinstellung")}</option><option value="on">{uiText("Aktiv")}</option><option value="off">{uiText("Aus")}</option></select></label>
